@@ -1,0 +1,116 @@
+{
+  "status": "VALID",
+  "genotype": {
+    "robot_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "kappa": [
+      1,
+      2,
+      1
+    ],
+    "pi": [
+      "2",
+      "1",
+      "3"
+    ]
+  },
+  "metrics": {
+    "mean_flow_seconds": {
+      "numerator": 62,
+      "denominator": 5
+    },
+    "remaining_distance_m": "18",
+    "delivery_ticks": [
+      [
+        "q1",
+        124
+      ],
+      [
+        "q2",
+        70
+      ],
+      [
+        "q3",
+        178
+      ]
+    ],
+    "parking_ticks": [
+      [
+        "1",
+        154
+      ],
+      [
+        "2",
+        100
+      ],
+      [
+        "3",
+        208
+      ]
+    ]
+  },
+  "issues": [],
+  "failed_robot": null,
+  "blocker": null,
+  "feasibility_only": false,
+  "counters": {
+    "counts": {
+      "alternatives": 9927,
+      "decodes": 1,
+      "evals": 1,
+      "full_validations": 1,
+      "labels": 129,
+      "misses": 1,
+      "prefix_validations": 2,
+      "timing_calls": 3,
+      "valid": 1,
+      "validations": 3
+    },
+    "checks": 194524,
+    "reservations": 50017,
+    "live_labels": 0,
+    "peak_live_labels": 5482,
+    "interruptions": [],
+    "elapsed_seconds": 0.4547319579999112,
+    "timings": {
+      "context": 0.0039667979999649106,
+      "timing": 0.4367591990001074,
+      "validate": 0.003106657999978779,
+      "d0": 0.44793753400006153
+    }
+  },
+  "limits": {
+    "evals": 100,
+    "decodes": 100,
+    "timing_calls": 1000,
+    "labels": 100000,
+    "live_labels": 100000,
+    "alternatives": 1000000,
+    "route_searches": 10000,
+    "route_expansions": 100000,
+    "combinations": 100000,
+    "repairs": 100,
+    "validations": 1000
+  },
+  "decoder_limits": {
+    "labels": 50000,
+    "checks": 5000000,
+    "alternatives": 500000,
+    "timing_labels": 20000,
+    "timing_alternatives": 200000,
+    "validator_checks": 1000000
+  },
+  "algorithm": "D0",
+  "output_written": true,
+  "catalog_id": "9d918b8d423a2a8e10f0cd6846c8e28b6a22973718d149eea7b4e49086e81591",
+  "configuration": {
+    "k_max": 8,
+    "r_max": 8,
+    "max_checks": 5000000,
+    "max_reservations": 1000000,
+    "deadline_seconds": null
+  }
+}

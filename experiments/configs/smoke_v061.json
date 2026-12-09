@@ -1,0 +1,80 @@
+{
+  "schema_version": 2,
+  "phase": "smoke",
+  "replicates": 1,
+  "scenario_seed_base": 410,
+  "optimizer_seed_base": 411,
+  "k_max": 8,
+  "r_max": 1,
+  "max_evals": 8,
+  "max_checks": 10000000,
+  "max_reservations": 3000000,
+  "max_labels": 100000,
+  "max_live_labels": 100000,
+  "max_alternatives": 1000000,
+  "validator_checks": 1000000,
+  "validator_reservations": 300000,
+  "timeout_seconds": 20,
+  "deadline_seconds": 15,
+  "mhbo_config": {
+    "p_max": 2,
+    "e_init": 4,
+    "e_fill": 1,
+    "g_max": 2,
+    "g_stall": 2,
+    "s_max": 2,
+    "s_min": 0.01,
+    "s_lo": 0.5,
+    "s_hi": 1.0,
+    "alpha_m": 0.9,
+    "energy": 1.0,
+    "energy_step": 0.25,
+    "mutation_probability": 0.3,
+    "worker_evals": 1,
+    "r_max": 1,
+    "boundary_test": false
+  },
+  "abc_config": {
+    "n_sources": 2,
+    "n_onlookers": 2,
+    "trial_limit": 2,
+    "max_cycles": 2,
+    "e_init": 4,
+    "r_max": 1,
+    "boundary_test": false
+  },
+  "contention_targets": [
+    "high"
+  ],
+  "preparation": {
+    "max_checks": 2000000,
+    "max_reservations": 200000,
+    "route_searches": 10000,
+    "route_expansions": 100000,
+    "combinations": 10000,
+    "timeout_seconds": 30
+  },
+  "generators": [
+    {
+      "family": "bottleneck",
+      "robot_counts": [
+        4
+      ],
+      "design": "controlled_v1"
+    },
+    {
+      "family": "grid",
+      "robot_counts": [
+        4
+      ],
+      "design": "controlled_v1"
+    },
+    {
+      "family": "bypass",
+      "robot_counts": [
+        4
+      ],
+      "design": "controlled_v1"
+    }
+  ]
+}

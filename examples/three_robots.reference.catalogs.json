@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "catalogs": {
+    "snapshot_fingerprint": "48c2a9dd72ba338470f8baf94dadc3d7d967f547ce77ffb5e768dd3671fff19b",
+    "catalog_version": "catalog-1",
+    "catalog_id": "9d918b8d423a2a8e10f0cd6846c8e28b6a22973718d149eea7b4e49086e81591",
+    "order_policy": "explicit-reference-order",
+    "robots": [
+      {
+        "robot_id": "1",
+        "routes": [
+          {
+            "robot_id": "1",
+            "edges": [
+              "A1B1",
+              "B1P1"
+            ],
+            "vertices": [
+              "A1",
+              "B1",
+              "P1"
+            ],
+            "steps": [
+              {
+                "vertex": "A1",
+                "services": [
+                  [
+                    "pickup",
+                    10
+                  ]
+                ],
+                "orientation": "0.0",
+                "turn_ticks": 0,
+                "edge_id": "A1B1",
+                "travel_ticks": 50
+              },
+              {
+                "vertex": "B1",
+                "services": [
+                  [
+                    "delivery",
+                    10
+                  ]
+                ],
+                "orientation": "0.0",
+                "turn_ticks": 0,
+                "edge_id": "B1P1",
+                "travel_ticks": 30
+              },
+              {
+                "vertex": "P1",
+                "services": [],
+                "orientation": "0.0",
+                "turn_ticks": 0,
+                "edge_id": null,
+                "travel_ticks": 0
+              }
+            ],
+            "free_ticks": 100,
+            "length": "6"
+          }
+        ]
+      },
+      {
+        "robot_id": "2",
+        "routes": [
+          {
+            "robot_id": "2",
+            "edges": [
+              "A2U",
+              "UV",
+              "VB2",
+              "B2P2"
+            ],
+            "vertices": [
+              "A2",
+              "U",
+              "V",
+              "B2",
+              "P2"
+            ],
+            "steps": [
+              {
+                "vertex": "A2",
+                "services": [
+                  [
+                    "pickup",
+                    10
+                  ]
+                ],
+                "orientation": "3.141592653589793",
+                "turn_ticks": 20,
+                "edge_id": "A2U",
+                "travel_ticks": 50
+              },
+              {
+                "vertex": "U",
+                "services": [],
+                "orientation": "1.5707963267948966",
+                "turn_ticks": 20,
+                "edge_id": "UV",
+                "travel_ticks": 50
+              },
+              {
+                "vertex": "V",
+                "services": [],
+                "orientation": "0.0",
+                "turn_ticks": 20,
+                "edge_id": "VB2",
+                "travel_ticks": 50
+              },
+              {
+                "vertex": "B2",
+                "services": [
+                  [
+                    "delivery",
+                    10
+                  ]
+                ],
+                "orientation": "1.5707963267948966",
+                "turn_ticks": 20,
+                "edge_id": "B2P2",
+                "travel_ticks": 30
+              },
+              {
+                "vertex": "P2",
+                "services": [],
+                "orientation": "1.5707963267948966",
+                "turn_ticks": 0,
+                "edge_id": null,
+                "travel_ticks": 0
+              }
+            ],
+            "free_ticks": 280,
+            "length": "14"
+          },
+          {
+            "robot_id": "2",
+            "edges": [
+              "A2B2",
+              "B2P2"
+            ],
+            "vertices": [
+              "A2",
+              "B2",
+              "P2"
+            ],
+            "steps": [
+              {
+                "vertex": "A2",
+                "services": [
+                  [
+                    "pickup",
+                    10
+                  ]
+                ],
+                "orientation": "1.5707963267948966",
+                "turn_ticks": 0,
+                "edge_id": "A2B2",
+                "travel_ticks": 50
+              },
+              {
+                "vertex": "B2",
+                "services": [
+                  [
+                    "delivery",
+                    10
+                  ]
+                ],
+                "orientation": "1.5707963267948966",
+                "turn_ticks": 0,
+                "edge_id": "B2P2",
+                "travel_ticks": 30
+              },
+              {
+                "vertex": "P2",
+                "services": [],
+                "orientation": "1.5707963267948966",
+                "turn_ticks": 0,
+                "edge_id": null,
+                "travel_ticks": 0
+              }
+            ],
+            "free_ticks": 100,
+            "length": "6"
+          }
+        ]
+      },
+      {
+        "robot_id": "3",
+        "routes": [
+          {
+            "robot_id": "3",
+            "edges": [
+              "A3B3",
+              "B3P3"
+            ],
+            "vertices": [
+              "A3",
+              "B3",
+              "P3"
+            ],
+            "steps": [
+              {
+                "vertex": "A3",
+                "services": [
+                  [
+                    "pickup",
+                    10
+                  ]
+                ],
+                "orientation": "0.7853981633974483",
+                "turn_ticks": 0,
+                "edge_id": "A3B3",
+                "travel_ticks": 50
+              },
+              {
+                "vertex": "B3",
+                "services": [
+                  [
+                    "delivery",
+                    10
+                  ]
+                ],
+                "orientation": "0.7853981633974483",
+                "turn_ticks": 0,
+                "edge_id": "B3P3",
+                "travel_ticks": 30
+              },
+              {
+                "vertex": "P3",
+                "services": [],
+                "orientation": "0.7853981633974483",
+                "turn_ticks": 0,
+                "edge_id": null,
+                "travel_ticks": 0
+              }
+            ],
+            "free_ticks": 100,
+            "length": "6"
+          }
+        ]
+      }
+    ]
+  }
+}

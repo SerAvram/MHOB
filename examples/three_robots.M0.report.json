@@ -1,0 +1,1605 @@
+{
+  "run_id": "e44b4d02ee4043f0912c2eca7345fdd8",
+  "algorithm": "M0",
+  "status": "VALID",
+  "output_written": true,
+  "output_plan_id": "m0-e44b4d02ee4043f0912c2eca7345fdd8",
+  "execution_checked": false,
+  "termination_reason": "STAGNATION",
+  "seed": 42,
+  "t_ref": {
+    "numerator": 7,
+    "denominator": 1
+  },
+  "model_best": {
+    "genotype": {
+      "robot_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "kappa": [
+        1,
+        1,
+        1
+      ],
+      "pi": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "j_t": {
+      "numerator": 62,
+      "denominator": 5
+    },
+    "j_l": "18",
+    "evaluation_index": 1
+  },
+  "feasibility_only": false,
+  "population": [
+    {
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "j_t": {
+        "numerator": 62,
+        "denominator": 5
+      },
+      "j_l": "18",
+      "evaluation_index": 1
+    },
+    {
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "3",
+          "2"
+        ]
+      },
+      "j_t": {
+        "numerator": 62,
+        "denominator": 5
+      },
+      "j_l": "18",
+      "evaluation_index": 9
+    },
+    {
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "2",
+          "3",
+          "1"
+        ]
+      },
+      "j_t": {
+        "numerator": 62,
+        "denominator": 5
+      },
+      "j_l": "18",
+      "evaluation_index": 4
+    },
+    {
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "3",
+          "2",
+          "1"
+        ]
+      },
+      "j_t": {
+        "numerator": 62,
+        "denominator": 5
+      },
+      "j_l": "18",
+      "evaluation_index": 7
+    }
+  ],
+  "initial_population_size": 3,
+  "degenerate_population": false,
+  "flights": [
+    {
+      "generation": 0,
+      "queen_before": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "quality_before": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "initial_speed": 0.6701252582589959,
+      "encounters": [
+        {
+          "drone": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "3",
+              "2",
+              "1"
+            ]
+          },
+          "f_queen": 1.7714285714285714,
+          "f_drone": 1.7714285714285714,
+          "speed": 0.6701252582589959,
+          "energy": 1.0,
+          "probability": 1.0,
+          "uniform": 0.2153137621075888,
+          "accepted": true,
+          "next_speed": 0.6031127324330964,
+          "next_energy": 0.75
+        },
+        {
+          "drone": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "2",
+              "3",
+              "1"
+            ]
+          },
+          "f_queen": 1.7714285714285714,
+          "f_drone": 1.7714285714285714,
+          "speed": 0.6031127324330964,
+          "energy": 0.75,
+          "probability": 1.0,
+          "uniform": 0.7634941290065239,
+          "accepted": true,
+          "next_speed": 0.5428014591897867,
+          "next_energy": 0.5
+        }
+      ],
+      "sperm": [
+        {
+          "robot_ids": [
+            "1",
+            "2",
+            "3"
+          ],
+          "kappa": [
+            1,
+            1,
+            1
+          ],
+          "pi": [
+            "3",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "robot_ids": [
+            "1",
+            "2",
+            "3"
+          ],
+          "kappa": [
+            1,
+            1,
+            1
+          ],
+          "pi": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "flight_stop": "DRONES_EXHAUSTED",
+      "offspring": [
+        {
+          "parent": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "3",
+              "2",
+              "1"
+            ]
+          },
+          "mask": [
+            0,
+            0,
+            1
+          ],
+          "fragment": [
+            0,
+            0
+          ],
+          "mutation": "PROBABILITY_SKIP",
+          "genotype": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "1",
+              "3",
+              "2"
+            ]
+          }
+        },
+        {
+          "parent": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "2",
+              "3",
+              "1"
+            ]
+          },
+          "mask": [
+            0,
+            1,
+            0
+          ],
+          "fragment": [
+            1,
+            2
+          ],
+          "mutation": "insert",
+          "genotype": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "3",
+              "1",
+              "2"
+            ]
+          }
+        }
+      ],
+      "queen_after": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "quality_after": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "population_size": 4,
+      "completed": true,
+      "stall": 1
+    },
+    {
+      "generation": 1,
+      "queen_before": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "quality_before": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "initial_speed": 0.9332418333776349,
+      "encounters": [
+        {
+          "drone": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "1",
+              "3",
+              "2"
+            ]
+          },
+          "f_queen": 1.7714285714285714,
+          "f_drone": 1.7714285714285714,
+          "speed": 0.9332418333776349,
+          "energy": 1.0,
+          "probability": 1.0,
+          "uniform": 0.4534103023684355,
+          "accepted": true,
+          "next_speed": 0.8399176500398714,
+          "next_energy": 0.75
+        },
+        {
+          "drone": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "3",
+              "2",
+              "1"
+            ]
+          },
+          "f_queen": 1.7714285714285714,
+          "f_drone": 1.7714285714285714,
+          "speed": 0.8399176500398714,
+          "energy": 0.75,
+          "probability": 1.0,
+          "uniform": 0.8341104266407503,
+          "accepted": true,
+          "next_speed": 0.7559258850358843,
+          "next_energy": 0.5
+        },
+        {
+          "drone": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "2",
+              "3",
+              "1"
+            ]
+          },
+          "f_queen": 1.7714285714285714,
+          "f_drone": 1.7714285714285714,
+          "speed": 0.7559258850358843,
+          "energy": 0.5,
+          "probability": 1.0,
+          "uniform": 0.1626540971560848,
+          "accepted": true,
+          "next_speed": 0.6803332965322959,
+          "next_energy": 0.25
+        }
+      ],
+      "sperm": [
+        {
+          "robot_ids": [
+            "1",
+            "2",
+            "3"
+          ],
+          "kappa": [
+            1,
+            1,
+            1
+          ],
+          "pi": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "robot_ids": [
+            "1",
+            "2",
+            "3"
+          ],
+          "kappa": [
+            1,
+            1,
+            1
+          ],
+          "pi": [
+            "3",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "robot_ids": [
+            "1",
+            "2",
+            "3"
+          ],
+          "kappa": [
+            1,
+            1,
+            1
+          ],
+          "pi": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "flight_stop": "DRONES_EXHAUSTED",
+      "offspring": [
+        {
+          "parent": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "1",
+              "3",
+              "2"
+            ]
+          },
+          "mask": [
+            1,
+            0,
+            1
+          ],
+          "fragment": [
+            2,
+            2
+          ],
+          "mutation": "PROBABILITY_SKIP",
+          "genotype": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "1",
+              "2",
+              "3"
+            ]
+          }
+        },
+        {
+          "parent": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "3",
+              "2",
+              "1"
+            ]
+          },
+          "mask": [
+            0,
+            1,
+            1
+          ],
+          "fragment": [
+            0,
+            2
+          ],
+          "mutation": "PROBABILITY_SKIP",
+          "genotype": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "1",
+              "2",
+              "3"
+            ]
+          }
+        },
+        {
+          "parent": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "2",
+              "3",
+              "1"
+            ]
+          },
+          "mask": [
+            0,
+            1,
+            1
+          ],
+          "fragment": [
+            0,
+            2
+          ],
+          "mutation": "insert",
+          "genotype": {
+            "robot_ids": [
+              "1",
+              "2",
+              "3"
+            ],
+            "kappa": [
+              1,
+              1,
+              1
+            ],
+            "pi": [
+              "1",
+              "3",
+              "2"
+            ]
+          }
+        }
+      ],
+      "queen_after": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "quality_after": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "population_size": 4,
+      "completed": true,
+      "stall": 2
+    }
+  ],
+  "evaluations": [
+    {
+      "index": 1,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": false,
+      "seconds": 0.43762328000002526,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 2,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.43673630100010996,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 3,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.4767510560000119,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 4,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "2",
+          "3",
+          "1"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": false,
+      "seconds": 0.5499202789999345,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 5,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.484867260999863,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 6,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "2",
+          "3",
+          "1"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.44952934700017977,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 7,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "3",
+          "2",
+          "1"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": false,
+      "seconds": 0.4634715980000692,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 8,
+      "phase": "initialization",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.48652174899984857,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 9,
+      "phase": "brood",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "3",
+          "2"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": false,
+      "seconds": 0.4945342720000099,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 10,
+      "phase": "Wroute",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          2,
+          1
+        ],
+        "pi": [
+          "1",
+          "3",
+          "2"
+        ]
+      },
+      "status": "HORIZON_EXCEEDED",
+      "duplicate": false,
+      "seconds": 0.48830131999989135,
+      "quality": null,
+      "issues": [
+        {
+          "code": "HORIZON_EXCEEDED",
+          "message": "Free completion exceeds horizon",
+          "robots": [],
+          "resource_id": null,
+          "start": null,
+          "end": null,
+          "operation_ids": []
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "2",
+          "1",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": false,
+      "seconds": 0.5071372800000518,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 12,
+      "phase": "brood",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "3",
+          "1",
+          "2"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": false,
+      "seconds": 0.5538830860000417,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 13,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "3",
+          "2",
+          "1"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.4933212809999077,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 14,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "3",
+          "2"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.44714278999981616,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 15,
+      "phase": "brood",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.4400323610000214,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 16,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "3",
+          "1",
+          "2"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.4708510920002027,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 17,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "2",
+          "1",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.465664550999918,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 18,
+      "phase": "brood",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.4635880470000302,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 19,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "2",
+          "3",
+          "1"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.46804746900011196,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 20,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "3",
+          "1",
+          "2"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.46939092699994944,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 21,
+      "phase": "brood",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "3",
+          "2"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.5002224180000212,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    },
+    {
+      "index": 22,
+      "phase": "Wroute",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          2,
+          1
+        ],
+        "pi": [
+          "1",
+          "3",
+          "2"
+        ]
+      },
+      "status": "HORIZON_EXCEEDED",
+      "duplicate": true,
+      "seconds": 0.4068331569999373,
+      "quality": null,
+      "issues": [
+        {
+          "code": "HORIZON_EXCEEDED",
+          "message": "Free completion exceeds horizon",
+          "robots": [],
+          "resource_id": null,
+          "start": null,
+          "end": null,
+          "operation_ids": []
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "phase": "Worder",
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "status": "VALID",
+      "duplicate": true,
+      "seconds": 0.4634996830000091,
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "issues": []
+    }
+  ],
+  "elite_history": [
+    {
+      "genotype": {
+        "robot_ids": [
+          "1",
+          "2",
+          "3"
+        ],
+        "kappa": [
+          1,
+          1,
+          1
+        ],
+        "pi": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "quality": [
+        {
+          "numerator": 62,
+          "denominator": 5
+        },
+        "18"
+      ],
+      "evaluation_index": 1
+    }
+  ],
+  "counters": {
+    "counts": {
+      "accepted_drones": 5,
+      "alternatives": 226131,
+      "broods": 5,
+      "combinations": 4,
+      "decodes": 23,
+      "encounters": 5,
+      "evals": 23,
+      "fail": 2,
+      "flights": 2,
+      "full_validations": 21,
+      "init_evals": 8,
+      "labels": 2881,
+      "mhbo_evals": 23,
+      "misses": 23,
+      "mutation_attempts": 2,
+      "mutation_only": 0,
+      "prefix_validations": 25,
+      "queen_replacements": 0,
+      "refill_evals": 0,
+      "repeated_genotypes": 16,
+      "route_expansions": 24,
+      "route_searches": 15,
+      "timing_calls": 69,
+      "valid": 21,
+      "validations": 46,
+      "worker_evals": 10,
+      "worker_improvements": 0
+    },
+    "checks": 4409120,
+    "reservations": 1139145,
+    "live_labels": 0,
+    "peak_live_labels": 5482,
+    "interruptions": [],
+    "elapsed_seconds": 10.929696637999996,
+    "timings": {
+      "context": 0.05373176399962176,
+      "catalogs": 0.0031682139999702486,
+      "timing": 10.615101379001771,
+      "validate": 0.07739177599955838,
+      "d0": 10.917380666000327,
+      "eval": 10.917765372999156,
+      "initialization": 3.785893035000072,
+      "mating_flight": 0.00022898599968357303,
+      "recombination": 0.00021110900024723378,
+      "workers": 4.680749332000232,
+      "refill": 1.7630000002100132e-06,
+      "mhbo": 10.923071335000031
+    }
+  },
+  "diagnostics": [
+    "NO_INCUMBENT",
+    "INITIALIZATION_REMAINING_EVALS=16",
+    "RNG=CPython random.Random MT19937; Python=3.12.14"
+  ],
+  "plan_id": "d0-9650a9fe5f11442d85eb",
+  "catalog_id": "902c01b797fbdc2df0d3eab5cc9e5cfeeb38f00d1094fd4aef910f37cd627d58",
+  "snapshot_fingerprint": "48c2a9dd72ba338470f8baf94dadc3d7d967f547ce77ffb5e768dd3671fff19b",
+  "config": {
+    "p_max": 4,
+    "e_init": 8,
+    "e_fill": 2,
+    "g_max": 3,
+    "g_stall": 2,
+    "s_max": 3,
+    "s_min": 0.01,
+    "s_lo": 0.5,
+    "s_hi": 1.0,
+    "alpha_m": 0.9,
+    "energy": 1.0,
+    "energy_step": 0.25,
+    "mutation_probability": 0.3,
+    "worker_evals": 2,
+    "r_max": 1,
+    "boundary_test": false
+  },
+  "search_limits": {
+    "evals": 24,
+    "decodes": 24,
+    "timing_calls": 1000,
+    "labels": 100000,
+    "live_labels": 100000,
+    "alternatives": 1000000,
+    "route_searches": 10000,
+    "route_expansions": 100000,
+    "combinations": 100000,
+    "repairs": 100,
+    "validations": 1000
+  },
+  "decoder_limits": {
+    "labels": 50000,
+    "checks": 5000000,
+    "alternatives": 500000,
+    "timing_labels": 20000,
+    "timing_alternatives": 200000,
+    "validator_checks": 1000000
+  },
+  "technical_limits": {
+    "max_checks": 10000000,
+    "max_reservations": 3000000,
+    "deadline_seconds": null,
+    "k_max": 8
+  },
+  "status_file": "/workspace/scratch/28e04a695323/stage3c/mhbo-warehouse/examples/three_robots.M0.plan.json.status.json"
+}

@@ -1,0 +1,9 @@
+{
+  "n_sources": 4,
+  "n_onlookers": 4,
+  "trial_limit": 2,
+  "max_cycles": 3,
+  "e_init": 8,
+  "r_max": 1,
+  "boundary_test": false
+}

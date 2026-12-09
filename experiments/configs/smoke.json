@@ -1,0 +1,16 @@
+{
+  "schema_version": 1, "phase": "smoke",
+  "templates": [
+    {"name": "corridor", "file": "examples/mhbo_corridor.scenario.json", "counts": {"low": 1, "medium": 2, "high": 3}},
+    {"name": "alternatives", "file": "examples/dabc_alternatives.scenario.json", "counts": {"low": 2, "medium": 3, "high": 4}}
+  ],
+  "levels": ["medium"], "replicates": 1,
+  "scenario_seed_base": 100000, "optimizer_seed_base": 200000,
+  "k_max": 8, "r_max": 1, "max_evals": 8,
+  "max_checks": 10000000, "max_reservations": 3000000,
+  "max_labels": 100000, "max_live_labels": 100000, "max_alternatives": 1000000,
+  "validator_checks": 1000000, "validator_reservations": 300000,
+  "timeout_seconds": 80, "deadline_seconds": null,
+  "mhbo_config": {"p_max": 2,"e_init": 4,"e_fill": 1,"g_max": 2,"g_stall": 2,"s_max": 2,"s_min": 0.01,"s_lo": 0.5,"s_hi": 1.0,"alpha_m": 0.9,"energy": 1.0,"energy_step": 0.25,"mutation_probability": 0.3,"worker_evals": 1,"r_max": 1,"boundary_test": false},
+  "abc_config": {"n_sources": 2,"n_onlookers": 2,"trial_limit": 2,"max_cycles": 2,"e_init": 4,"r_max": 1,"boundary_test": false}
+}

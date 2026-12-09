@@ -1,0 +1,18 @@
+{
+  "p_max": 4,
+  "e_init": 8,
+  "e_fill": 2,
+  "g_max": 3,
+  "g_stall": 2,
+  "s_max": 3,
+  "s_min": 0.01,
+  "s_lo": 0.5,
+  "s_hi": 1.0,
+  "alpha_m": 0.9,
+  "energy": 1.0,
+  "energy_step": 0.25,
+  "mutation_probability": 0.3,
+  "worker_evals": 2,
+  "r_max": 1,
+  "boundary_test": true
+}

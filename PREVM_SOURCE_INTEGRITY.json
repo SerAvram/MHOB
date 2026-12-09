@@ -1,0 +1,304 @@
+{
+  "name": "mhbo-warehouse-v062-prevm-rc1",
+  "date": "2026-10-29",
+  "runtime_src_modules": 67,
+  "runtime_source_digest": "4f70bb2481c9adc40a2e93ba0b59b3c68e1724c0845d2ae4f123a5b973920a17",
+  "runtime_modules_unmodified_vs_previous_spike": true,
+  "local_test_evidence": {
+    "full_regression": "469 passed in 135.46s",
+    "new_locked_prefix_differential": "12 passed",
+    "new_gate_contract": "4 passed"
+  },
+  "independent_vm_previous_core_tests": "453 passed in 42.97s",
+  "local_preparation": {
+    "N4": 8,
+    "N8": 8,
+    "N12": 8,
+    "all_VALID": true
+  },
+  "Grid8_paired_calibration": {
+    "status": "3/3 VALID",
+    "B_JT": 62.5,
+    "M0_JT": 56.5,
+    "DABC_JT": 62.5,
+    "M0_flights_completed": 3,
+    "DABC_cycles_completed": 2,
+    "depth_gate": "PASS"
+  },
+  "N12_baselines": {
+    "valid": 8,
+    "total": 8,
+    "metasearch_not_tested": true
+  },
+  "warning": "NOT A FREEZE, NOT A FORMAL EQUIVALENCE PROOF, NO STATISTICAL SUPERIORITY",
+  "files": [
+    {
+      "path": "src/mhbo_warehouse/__init__.py",
+      "sha256": "7ae292b4e724ecda1f18fff5a6978c624e6b9af77d54908eb2777c5354a59ec4"
+    },
+    {
+      "path": "src/mhbo_warehouse/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "src/mhbo_warehouse/cli.py",
+      "sha256": "ea08bb8872e7e29cd985706802ffbaee5f32553d94c52ac1acfe55ba22582229"
+    },
+    {
+      "path": "src/mhbo_warehouse/domain/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/mhbo_warehouse/domain/graph.py",
+      "sha256": "005e899d2060a708d45a6e8eb62058cb83e1742a80d441efda311497852fd85b"
+    },
+    {
+      "path": "src/mhbo_warehouse/domain/immutable.py",
+      "sha256": "a2daabba9cc7ce0c6d72b3f30ec856fab5c7431ff0bcfb31be371f02c9363f5f"
+    },
+    {
+      "path": "src/mhbo_warehouse/domain/plans.py",
+      "sha256": "b58bfdc7e064ee52c483a6e15ae2ede5733ef72a4c8ff9f5559f299185200d6b"
+    },
+    {
+      "path": "src/mhbo_warehouse/domain/robots.py",
+      "sha256": "f676b3022bde357e2ed52c1c6df6655bbeee76ae0e445f3939817484484f3c1e"
+    },
+    {
+      "path": "src/mhbo_warehouse/domain/snapshots.py",
+      "sha256": "975ec6a68b435826d88bff4d8a9b601ca0b47840ae9c0d552fab2b224e7b856a"
+    },
+    {
+      "path": "src/mhbo_warehouse/domain/tasks.py",
+      "sha256": "cf54d9cf3fbb12035fa38391c586159836ae5972bb085a575a251602bc228100"
+    },
+    {
+      "path": "src/mhbo_warehouse/errors.py",
+      "sha256": "3ddea06a44fb0109c96267bfbc20c73c13334992e00d579a991500344ccba160"
+    },
+    {
+      "path": "src/mhbo_warehouse/experiments/__init__.py",
+      "sha256": "55cdd72337a7bd6ecd65861523c329049fb009d113a07ab8f4c47f8a7f9e940c"
+    },
+    {
+      "path": "src/mhbo_warehouse/experiments/__main__.py",
+      "sha256": "ddef70bf09db50028921b58fccb6ac46b5111a757fd8c83361facb40bda3f7c0"
+    },
+    {
+      "path": "src/mhbo_warehouse/experiments/core.py",
+      "sha256": "0475f5b5ede39bcdeb478ea5152a64a16ed36e535c83767765719aea4982d209"
+    },
+    {
+      "path": "src/mhbo_warehouse/experiments/prepare_worker.py",
+      "sha256": "37409325f70e5704676cebf57d429f6a3e9efd9ee0c52756e8e73ed4d777205a"
+    },
+    {
+      "path": "src/mhbo_warehouse/experiments/scaled.py",
+      "sha256": "6b98390f3a0f0d639493b3aa03b9d880d707eb1d2f91aa0a9d982e9a29af4165"
+    },
+    {
+      "path": "src/mhbo_warehouse/experiments/scaled_stats.py",
+      "sha256": "f9ea56c42968fd39893536b3b2b3a2acd1a0fb2835871028c7fbabbf7111fbcf"
+    },
+    {
+      "path": "src/mhbo_warehouse/experiments/stats.py",
+      "sha256": "96f9717a4d7bd38be64fecee91ebebf720839be03b8b2fa67c15faefe273af4a"
+    },
+    {
+      "path": "src/mhbo_warehouse/io/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/mhbo_warehouse/io/planning.py",
+      "sha256": "f5a388926e6968123a381f061225e68e3c93d38576c3414f695e0cdf5ddc62f2"
+    },
+    {
+      "path": "src/mhbo_warehouse/io/schemas.py",
+      "sha256": "271c4dc187ac800f8f31e4d7a22e5b5a02cf47b788b5251ccb484f00d08a3bd6"
+    },
+    {
+      "path": "src/mhbo_warehouse/motion/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/mhbo_warehouse/motion/kinematics.py",
+      "sha256": "563d2d5aa8519af35c13d5808ceb0b2c17cafca96d1eee764f879670371f5e6c"
+    },
+    {
+      "path": "src/mhbo_warehouse/motion/timebase.py",
+      "sha256": "76099d37fefb3965906725d06d5cb20b1c546c7233399562612de03ce18892bf"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/__init__.py",
+      "sha256": "5b431ecde1b8156017478dc8282bde9cd751bdc791567169d9530c4bc04c7655"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/abc.py",
+      "sha256": "b20a9b4b4b0ce31605e34c7fe471e7a0ab69d83f8aae4a158c0b3e32e6c0af70"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/abc_colony.py",
+      "sha256": "b152e4e02f336a787519a0c0e1d74778bb9a10b74fdc400db4004a2f967a027d"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/abc_config.py",
+      "sha256": "8a3d718128b2861af2ab256cfcb588499590e87fc0636405e2ba0636a30efba6"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/abc_operators.py",
+      "sha256": "25e5453856212c43d1ab6a69ef3e3560962fce480e82fce1e4b9910bb121a3c1"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/abc_results.py",
+      "sha256": "2c22d0294a98d88b4e5cc25020c796393ab86fa97a197499828b21acc9acbfda"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/cli.py",
+      "sha256": "855c04b8e2087c305b0752816a2d7c481d672fdb4434222df7be1ab891552433"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/config.py",
+      "sha256": "b0ddf5282bfd4549ace6d72de1c895270cd8252f4f171715cc3c775fe969a621"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/crossover.py",
+      "sha256": "72506b3de897d018ba1ecfaaeb13f5fa17ac20a80375add88a2f459d7c20c02f"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/elite.py",
+      "sha256": "e947e4212e52d4b1130003bed8441ab5ad68db113eb1b077df1cb9ea0ff6de46"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/evaluation_session.py",
+      "sha256": "7291ab88fd9a6ddc5feaabba319a719f01309c812fa9fcd9fb6a382c1557f64a"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/mating_flight.py",
+      "sha256": "a68b1d19e9697fe044ec5fefd379356226633b6f3a844089d8efb5afaa6c05a0"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/mhbo.py",
+      "sha256": "3b96921ad096f9a2b96c58559101ab27a51e669b3c046082e4352cf090fc3dfd"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/mutation.py",
+      "sha256": "4de9bc66e44731fae6f7f5e96384d40d2770b219bd6322f95f68e3ecf789b461"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/population.py",
+      "sha256": "3e1475abeb1384b51872bdb96ac3c1f997e26129f2aaf935927442df1520d851"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/results.py",
+      "sha256": "457a060313b1a1730c68b53c8f2ba6d9f5749d65141a6b3fe795f50b05d1cbef"
+    },
+    {
+      "path": "src/mhbo_warehouse/optimization/workers.py",
+      "sha256": "c9311b96a205b9abfcb0fac31823321a23035cde664d36e32a95b7ebacbb6207"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/__init__.py",
+      "sha256": "751ee3cf06d7e3f29fdbc2bc04f9422afeee258c2ae6f7d383bc2b4ec5cc4446"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/baseline.py",
+      "sha256": "ac14f23abd4cda39f11829d938132fc2edd5b632921b022e4a417737338753cd"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/budgets.py",
+      "sha256": "30f025918f931f44ead1b0f0e4a38be6373502b8df8b9b6a3184740a67bb2620"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/catalogs.py",
+      "sha256": "76eb8b190e7c770cca3ea2149c038ead46fee6b97293871a6906323bfe1d9de9"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/cli.py",
+      "sha256": "bb61491ad4da7ed682e10f4aac0bad718a80cb0d74d569aefde8c7396b4c05cc"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/context.py",
+      "sha256": "f6107cdfb7ef9e74ce4d181c1a2897aa0786d11479efc50dc204f11eb225bcfc"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/decoder_d0.py",
+      "sha256": "794886f5ad1453024930421ab2d4268090bf5fa068cffde83809e9c4b74cb47c"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/evaluation.py",
+      "sha256": "ef0cde5268185d0fd1d7fb5d6af0e19660977ba4cc78956bb277e1f261206acf"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/repair.py",
+      "sha256": "3d5115e5ed4fe167df4090c682e4df58d647ea98c6978b1d6ffae3c8becf0e34"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/results.py",
+      "sha256": "de4298f0f99a635474f40fd781099f69ea1af98b078b7c09a05b32dd48991f62"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/route_search.py",
+      "sha256": "824ff70be61c3abf4c935a5d0566059df7410bae62adaeabb72d5f5ab7899ba9"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/safe_intervals.py",
+      "sha256": "6ac84e868e5b86a9a4bec5df3eda72536285f161491e3f8924ddffc1d5da41ca"
+    },
+    {
+      "path": "src/mhbo_warehouse/planning/timing.py",
+      "sha256": "b90f705930180ac038f4fdec7c395dea00751b0fe92e5d29df70aba8c3515d05"
+    },
+    {
+      "path": "src/mhbo_warehouse/resources/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/mhbo_warehouse/resources/conflicts.py",
+      "sha256": "29d4055c5711b271a6cb71aa5f3cfc3c3adf997c1da03c3569066f80254a4b24"
+    },
+    {
+      "path": "src/mhbo_warehouse/resources/intervals.py",
+      "sha256": "f78c2a76ed19e7cb3e21c4563c16ecb065482691831cf6e41f92aa528edf3dc1"
+    },
+    {
+      "path": "src/mhbo_warehouse/resources/model.py",
+      "sha256": "1c4c3f8a146b267f4a943562a5c7ff08e6e195882260c84728f920ee9eacb893"
+    },
+    {
+      "path": "src/mhbo_warehouse/resources/reservations.py",
+      "sha256": "5590025d9ab0999bd2f40d23fb712f8372872772608c511b029c45cec30f1488"
+    },
+    {
+      "path": "src/mhbo_warehouse/scenarios/__init__.py",
+      "sha256": "d44b3fd0267eaf8a1b83063584c1fc735bee0dd720098fc16ed26874db0fa8e4"
+    },
+    {
+      "path": "src/mhbo_warehouse/scenarios/diagnostics.py",
+      "sha256": "fba605e524005bdd84aa6d4e0af5cbdd1483b274a400d1a9de9af0bb055a5d3c"
+    },
+    {
+      "path": "src/mhbo_warehouse/scenarios/geometry.py",
+      "sha256": "92b66dc5e39ae1059a9365cc2948ab24b9dee31112c3acc7610c53bca21222c8"
+    },
+    {
+      "path": "src/mhbo_warehouse/scenarios/topologies.py",
+      "sha256": "844f5488546e28fbdcfe5cfa9e922f294cbfe6de5a328875baca9bc301bb4419"
+    },
+    {
+      "path": "src/mhbo_warehouse/validation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/mhbo_warehouse/validation/model.py",
+      "sha256": "6b0e9c7065e321b345e19ea86b4b953b5e1612c936dc53efff69e6f6c053a098"
+    },
+    {
+      "path": "src/mhbo_warehouse/validation/results.py",
+      "sha256": "8d141e94327b5ba8f0abf3f8bbf788ec310bca9bd229e6635c33e4152e047f97"
+    },
+    {
+      "path": "src/mhbo_warehouse/validation/validator.py",
+      "sha256": "a9509f87643217fd0fee205b290b475409af1775511b19f080e79873f408bec0"
+    }
+  ]
+}

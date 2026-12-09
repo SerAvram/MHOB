@@ -1,0 +1,122 @@
+{
+  "case": "lanes-10",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "python": "3.12.14",
+  "robots": 10,
+  "vertices": 30,
+  "edges": 20,
+  "horizon_ticks": 120,
+  "status": "VALID",
+  "metrics": {
+    "mean_flow_seconds": null,
+    "remaining_distance_m": "60",
+    "delivery_ticks": [],
+    "parking_ticks": [
+      [
+        "00",
+        80
+      ],
+      [
+        "01",
+        80
+      ],
+      [
+        "02",
+        80
+      ],
+      [
+        "03",
+        80
+      ],
+      [
+        "04",
+        80
+      ],
+      [
+        "05",
+        80
+      ],
+      [
+        "06",
+        80
+      ],
+      [
+        "07",
+        80
+      ],
+      [
+        "08",
+        80
+      ],
+      [
+        "09",
+        80
+      ]
+    ]
+  },
+  "catalog_id": "e50249f77473ebd95e6611bad63f6d13fde8bbb318ab8678ec7d2ed0d320f0c7",
+  "uninstrumented": {
+    "counts": {
+      "alternatives": 8370,
+      "combinations": 10,
+      "decodes": 1,
+      "evals": 1,
+      "full_validations": 1,
+      "labels": 330,
+      "misses": 1,
+      "prefix_validations": 2,
+      "route_expansions": 60,
+      "route_searches": 30,
+      "timing_calls": 10,
+      "valid": 1,
+      "validations": 3
+    },
+    "checks": 124660,
+    "reservations": 33290,
+    "live_labels": 0,
+    "peak_live_labels": 807,
+    "interruptions": [],
+    "elapsed_seconds": 0.35440453600006094,
+    "timings": {
+      "context": 0.009402255000054538,
+      "catalogs": 0.007355768000024909,
+      "timing": 0.3263383859999749,
+      "validate": 0.00790368100001615,
+      "d0": 0.346948881000003
+    }
+  },
+  "instrumented": {
+    "counts": {
+      "alternatives": 8370,
+      "combinations": 10,
+      "decodes": 1,
+      "evals": 1,
+      "full_validations": 1,
+      "labels": 330,
+      "misses": 1,
+      "prefix_validations": 2,
+      "route_expansions": 60,
+      "route_searches": 30,
+      "timing_calls": 10,
+      "valid": 1,
+      "validations": 3
+    },
+    "checks": 124660,
+    "reservations": 33290,
+    "live_labels": 0,
+    "peak_live_labels": 807,
+    "interruptions": [],
+    "elapsed_seconds": 4.515134098999965,
+    "timings": {
+      "context": 0.16911719500001254,
+      "catalogs": 0.12274728800002777,
+      "timing": 4.093487898999911,
+      "validate": 0.14954483300004995,
+      "d0": 4.391760255000008
+    }
+  },
+  "tracemalloc_peak_bytes": 1236304,
+  "process_ru_maxrss_kib": 18416,
+  "same_plan_and_counters": true,
+  "profile": "         3416235 function calls (3404075 primitive calls) in 4.206 seconds\n\n   Ordered by: cumulative time\n   List reduced from 206 to 12 due to restriction <12>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    4.515    4.515 profile_small.py:81(execute)\n        1    0.000    0.000    4.515    4.515 baseline.py:32(plan_baseline)\n        1    0.000    0.000    4.392    4.392 evaluation.py:9(evaluate)\n        1    0.020    0.020    4.392    4.392 decoder_d0.py:21(decode_d0)\n       10    0.867    0.087    4.094    0.409 timing.py:27(timing)\n     8390    0.667    0.000    2.071    0.000 context.py:46(claims)\n    49898    0.147    0.000    0.695    0.000 immutable.py:10(__post_init__)\n   175145    0.589    0.000    0.646    0.000 budgets.py:55(_check)\n   133040    0.111    0.000    0.618    0.000 budgets.py:64(consume)\n    16420    0.060    0.000    0.456    0.000 timing.py:57(op)\n     8370    0.042    0.000    0.376    0.000 safe_intervals.py:89(check)\n    51256    0.221    0.000    0.314    0.000 dataclasses.py:1278(fields)\n\n\n"
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "request": {
+    "snapshot_fingerprint": "48c2a9dd72ba338470f8baf94dadc3d7d967f547ce77ffb5e768dd3671fff19b",
+    "catalog_id": "902c01b797fbdc2df0d3eab5cc9e5cfeeb38f00d1094fd4aef910f37cd627d58",
+    "genotype": {
+      "robot_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "kappa": [
+        1,
+        1,
+        1
+      ],
+      "pi": [
+        "2",
+        "1",
+        "3"
+      ]
+    }
+  }
+}

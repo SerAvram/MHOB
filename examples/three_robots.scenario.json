@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "snapshot": {
+    "id": "three-robots",
+    "context_version": 1,
+    "catalog_version": "catalog-1",
+    "assignment_version": 1,
+    "locked_version": 1,
+    "timebase": {
+      "quantum_s": "0.1"
+    },
+    "now": 0,
+    "horizon": 250,
+    "known_from": -2,
+    "known_until": 252,
+    "graph": {
+      "vertices": [
+        {
+          "id": "A1",
+          "x": "-2",
+          "y": "0",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "B1",
+          "x": "2",
+          "y": "0",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "P1",
+          "x": "4",
+          "y": "0",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "A2",
+          "x": "0",
+          "y": "-2",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "B2",
+          "x": "0",
+          "y": "2",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "P2",
+          "x": "0",
+          "y": "4",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "A3",
+          "x": "-1.4142135623730950488",
+          "y": "-1.4142135623730950488",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "B3",
+          "x": "1.4142135623730950488",
+          "y": "1.4142135623730950488",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "P3",
+          "x": "2.8284271247461900976",
+          "y": "2.8284271247461900976",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "U",
+          "x": "-4",
+          "y": "-2",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        },
+        {
+          "id": "V",
+          "x": "-4",
+          "y": "2",
+          "free_radius": "0.4",
+          "allowed_orientations": []
+        }
+      ],
+      "edges": [
+        {
+          "id": "A1B1",
+          "source": "A1",
+          "target": "B1",
+          "length": "4",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "A2B2",
+          "source": "A2",
+          "target": "B2",
+          "length": "4",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "A3B3",
+          "source": "A3",
+          "target": "B3",
+          "length": "4",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "B1P1",
+          "source": "B1",
+          "target": "P1",
+          "length": "2",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "B2P2",
+          "source": "B2",
+          "target": "P2",
+          "length": "2",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "B3P3",
+          "source": "B3",
+          "target": "P3",
+          "length": "2",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "A2U",
+          "source": "A2",
+          "target": "U",
+          "length": "4",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "UV",
+          "source": "U",
+          "target": "V",
+          "length": "4",
+          "width": "1",
+          "speed_limit": "1"
+        },
+        {
+          "id": "VB2",
+          "source": "V",
+          "target": "B2",
+          "length": "4",
+          "width": "1",
+          "speed_limit": "1"
+        }
+      ]
+    },
+    "resource_map": {
+      "resources": [
+        {
+          "id": "v:A1",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:B1",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:P1",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:A2",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:B2",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:P2",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:A3",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:B3",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:P3",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:U",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "v:V",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:A1B1",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:A2B2",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:A3B3",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:B1P1",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:B2P2",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:B3P3",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:A2U",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:UV",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "e:VB2",
+          "capacity": 1,
+          "guard_ticks": 2
+        },
+        {
+          "id": "Z",
+          "capacity": 1,
+          "guard_ticks": 2
+        }
+      ],
+      "vertex_bindings": [
+        {
+          "object_id": "A1",
+          "resources": [
+            "v:A1"
+          ]
+        },
+        {
+          "object_id": "B1",
+          "resources": [
+            "v:B1"
+          ]
+        },
+        {
+          "object_id": "P1",
+          "resources": [
+            "v:P1"
+          ]
+        },
+        {
+          "object_id": "A2",
+          "resources": [
+            "v:A2"
+          ]
+        },
+        {
+          "object_id": "B2",
+          "resources": [
+            "v:B2"
+          ]
+        },
+        {
+          "object_id": "P2",
+          "resources": [
+            "v:P2"
+          ]
+        },
+        {
+          "object_id": "A3",
+          "resources": [
+            "v:A3"
+          ]
+        },
+        {
+          "object_id": "B3",
+          "resources": [
+            "v:B3"
+          ]
+        },
+        {
+          "object_id": "P3",
+          "resources": [
+            "v:P3"
+          ]
+        },
+        {
+          "object_id": "U",
+          "resources": [
+            "v:U"
+          ]
+        },
+        {
+          "object_id": "V",
+          "resources": [
+            "v:V"
+          ]
+        }
+      ],
+      "edge_bindings": [
+        {
+          "object_id": "A1B1",
+          "resources": [
+            "e:A1B1",
+            "Z"
+          ]
+        },
+        {
+          "object_id": "A2B2",
+          "resources": [
+            "e:A2B2",
+            "Z"
+          ]
+        },
+        {
+          "object_id": "A3B3",
+          "resources": [
+            "e:A3B3",
+            "Z"
+          ]
+        },
+        {
+          "object_id": "B1P1",
+          "resources": [
+            "e:B1P1"
+          ]
+        },
+        {
+          "object_id": "B2P2",
+          "resources": [
+            "e:B2P2"
+          ]
+        },
+        {
+          "object_id": "B3P3",
+          "resources": [
+            "e:B3P3"
+          ]
+        },
+        {
+          "object_id": "A2U",
+          "resources": [
+            "e:A2U"
+          ]
+        },
+        {
+          "object_id": "UV",
+          "resources": [
+            "e:UV"
+          ]
+        },
+        {
+          "object_id": "VB2",
+          "resources": [
+            "e:VB2"
+          ]
+        }
+      ],
+      "holding": [
+        "A1",
+        "B1",
+        "P1",
+        "A2",
+        "B2",
+        "P2",
+        "A3",
+        "B3",
+        "P3"
+      ],
+      "zones": [
+        {
+          "id": "Z",
+          "edges": [
+            "A1B1",
+            "A2B2",
+            "A3B3"
+          ],
+          "interior_vertices": [],
+          "upstream_holding": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "exit_buffers": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "resource_id": "Z"
+        }
+      ],
+      "incompatible": [],
+      "clearance": "0.05",
+      "geometry_evidence": "Analytic three-robot example; center-line intersection Z; full endpoint envelopes; 0.4m square + 0.05m clearance",
+      "version": "geometry-1"
+    },
+    "specifications": [
+      {
+        "id": "amr",
+        "length": "0.4",
+        "width": "0.4",
+        "max_speed": "1",
+        "acceleration": "1",
+        "braking_limit": "1",
+        "angular_speed": "1.570796326794896619231321692",
+        "angular_acceleration": "1.570796326794896619231321692",
+        "payload_capacity": "20"
+      }
+    ],
+    "robots": [
+      {
+        "id": "1",
+        "specification_id": "amr",
+        "parking": "P1",
+        "vertex": "A1",
+        "orientation": "0.0",
+        "phase": "awaiting_pickup",
+        "task_id": "q1",
+        "load": "0",
+        "plan_version": 0,
+        "edge_id": null,
+        "edge_distance": "0",
+        "speed": "0",
+        "angular_speed": "0",
+        "mode": "stopped",
+        "service_kind": null,
+        "service_remaining_ticks": 0
+      },
+      {
+        "id": "2",
+        "specification_id": "amr",
+        "parking": "P2",
+        "vertex": "A2",
+        "orientation": "1.5707963267948966",
+        "phase": "awaiting_pickup",
+        "task_id": "q2",
+        "load": "0",
+        "plan_version": 0,
+        "edge_id": null,
+        "edge_distance": "0",
+        "speed": "0",
+        "angular_speed": "0",
+        "mode": "stopped",
+        "service_kind": null,
+        "service_remaining_ticks": 0
+      },
+      {
+        "id": "3",
+        "specification_id": "amr",
+        "parking": "P3",
+        "vertex": "A3",
+        "orientation": "0.7853981633974483",
+        "phase": "awaiting_pickup",
+        "task_id": "q3",
+        "load": "0",
+        "plan_version": 0,
+        "edge_id": null,
+        "edge_distance": "0",
+        "speed": "0",
+        "angular_speed": "0",
+        "mode": "stopped",
+        "service_kind": null,
+        "service_remaining_ticks": 0
+      }
+    ],
+    "tasks": [
+      {
+        "id": "q1",
+        "pickup": "A1",
+        "delivery": "B1",
+        "release_tick": 0,
+        "pickup_seconds": "1",
+        "delivery_seconds": "1",
+        "mass": "10"
+      },
+      {
+        "id": "q2",
+        "pickup": "A2",
+        "delivery": "B2",
+        "release_tick": 0,
+        "pickup_seconds": "1",
+        "delivery_seconds": "1",
+        "mass": "10"
+      },
+      {
+        "id": "q3",
+        "pickup": "A3",
+        "delivery": "B3",
+        "release_tick": 0,
+        "pickup_seconds": "1",
+        "delivery_seconds": "1",
+        "mass": "10"
+      }
+    ],
+    "assignments": [
+      {
+        "task_id": "q1",
+        "robot_id": "1"
+      },
+      {
+        "task_id": "q2",
+        "robot_id": "2"
+      },
+      {
+        "task_id": "q3",
+        "robot_id": "3"
+      }
+    ],
+    "locked_prefixes": [],
+    "external_reservations": []
+  }
+}

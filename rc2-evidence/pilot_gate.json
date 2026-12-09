@@ -1,0 +1,35 @@
+{
+  "completed": 72,
+  "depth_counts": {
+    "BASELINE_VALID": 24,
+    "OPERATOR_COVERAGE_OBSERVED": 48
+  },
+  "manifest_id": "d6ed4949b4faa2d9567e318a5f674b37217a35c7ff7d2fc572c50a4e19010bf7",
+  "note": "PASS is operator readiness only. Never interpret as superiority, never drop failed pilot scenarios.",
+  "observed_contention_counts": {
+    "high": 7,
+    "low": 3,
+    "medium": 14
+  },
+  "planned": 72,
+  "prepared_total": 24,
+  "prepared_valid": 24,
+  "preregistration": {
+    "main_template_digest": "61b41437e115f9a75f5adcbaa99c10b39f87cb330a79ea21b1f63a4bfdb09d1a",
+    "pilot_config_digest": "7cc694908378c1f53ae33f75a22bbe6f8357dea679c905c8146dd48a4e46e331"
+  },
+  "problems": [],
+  "run_anomalies": [],
+  "source_digest": "4f70bb2481c9adc40a2e93ba0b59b3c68e1724c0845d2ae4f123a5b973920a17",
+  "status": "PASS",
+  "target_mismatch_count": 9,
+  "termination_counts": {
+    "B:None": 24,
+    "D-ABC:MAX_CYCLES": 19,
+    "D-ABC:global evals limit": 3,
+    "D-ABC:wall-clock deadline": 2,
+    "M0:GMAX": 8,
+    "M0:STAGNATION": 15,
+    "M0:wall-clock deadline": 1
+  }
+}

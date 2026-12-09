@@ -1,0 +1,1015 @@
+[
+  {
+    "elapsed_seconds": 0.13555953599984605,
+    "family": "bottleneck",
+    "report": {
+      "budget": {
+        "checks": 3744,
+        "counts": {
+          "combinations": 4,
+          "prefix_validations": 1,
+          "route_expansions": 257,
+          "route_searches": 40,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.03195758900005785,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.004432039999983317,
+          "context": 0.005997862999947756
+        }
+      },
+      "catalog_build_checks": 1821,
+      "catalog_id": "1e66b02a14d3a4f13602892758af034da4a65f212744b4a2ae3b32d22a78b6ca",
+      "diagnostics": {
+        "active_missions": 4,
+        "alternatives_max": 1,
+        "alternatives_median": 1.0,
+        "alternatives_min": 1,
+        "contention_target": "high",
+        "critical_zones": 1,
+        "edges": 33,
+        "fraction_at_least_two": 0.0,
+        "holding_vertices": 22,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "medium",
+        "potential_peak": 2.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 28,
+        "zone_potential_peaks": {
+          "Z00": 2.0
+        }
+      },
+      "elapsed_seconds": 0.055986038000128246,
+      "issues": [],
+      "peak_rss_kib": 15872,
+      "snapshot_fingerprint": "4ab2d5dd984453f02ceef9711955d4899dd5ac2c7144bb17e4ee0e4301f4d3d6",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 1923,
+      "timings": {
+        "catalog_build_seconds": 0.0044451789999584435,
+        "generation_seconds": 0.02294048300018403,
+        "structural_validation_seconds": 0.02513115600004312
+      }
+    },
+    "robot_count": 4,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.26112621300012506,
+    "family": "bottleneck",
+    "report": {
+      "budget": {
+        "checks": 15352,
+        "counts": {
+          "combinations": 8,
+          "prefix_validations": 1,
+          "route_expansions": 1213,
+          "route_searches": 112,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.10399092800003018,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.015066594000018085,
+          "context": 0.01954538500012859
+        }
+      },
+      "catalog_build_checks": 10197,
+      "catalog_id": "c8114b47cf57db52d3f6e5be7a75ee62f4c189ec7880bac9d525864fa5a76fe7",
+      "diagnostics": {
+        "active_missions": 8,
+        "alternatives_max": 1,
+        "alternatives_median": 1.0,
+        "alternatives_min": 1,
+        "contention_target": "high",
+        "critical_zones": 1,
+        "edges": 69,
+        "fraction_at_least_two": 0.0,
+        "holding_vertices": 42,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "medium",
+        "potential_peak": 2.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 56,
+        "zone_potential_peaks": {
+          "Z00": 2.0
+        }
+      },
+      "elapsed_seconds": 0.17062605499995698,
+      "issues": [],
+      "peak_rss_kib": 16256,
+      "snapshot_fingerprint": "fbb3d895afe9fe487a35c7be560fd753eac4ce3572cdaf3f7a51a8c6344c6ffd",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 5155,
+      "timings": {
+        "catalog_build_seconds": 0.015082718000030582,
+        "generation_seconds": 0.06584681699996509,
+        "structural_validation_seconds": 0.08465879100003804
+      }
+    },
+    "robot_count": 8,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.4341194720000203,
+    "family": "bottleneck",
+    "report": {
+      "budget": {
+        "checks": 39134,
+        "counts": {
+          "combinations": 12,
+          "prefix_validations": 1,
+          "route_expansions": 3329,
+          "route_searches": 216,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.20406747700008054,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.034490279999999984,
+          "context": 0.040174246000105995
+        }
+      },
+      "catalog_build_checks": 29435,
+      "catalog_id": "ecde2dcff478d374a709f2f485fd287a64e0c8acc95fd319e0e173e0d6cffe3b",
+      "diagnostics": {
+        "active_missions": 12,
+        "alternatives_max": 1,
+        "alternatives_median": 1.0,
+        "alternatives_min": 1,
+        "contention_target": "high",
+        "critical_zones": 1,
+        "edges": 105,
+        "fraction_at_least_two": 0.0,
+        "holding_vertices": 62,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "medium",
+        "potential_peak": 2.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 84,
+        "zone_potential_peaks": {
+          "Z00": 2.0
+        }
+      },
+      "elapsed_seconds": 0.3414034150000589,
+      "issues": [],
+      "peak_rss_kib": 16640,
+      "snapshot_fingerprint": "38b1b224008f1492009b93038a76329038476c886445d6c3cfa852a89b194b27",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 9699,
+      "timings": {
+        "catalog_build_seconds": 0.034506903999954375,
+        "generation_seconds": 0.1362899500002186,
+        "structural_validation_seconds": 0.1644554849999622
+      }
+    },
+    "robot_count": 12,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.1766722759998629,
+    "family": "grid",
+    "report": {
+      "budget": {
+        "checks": 6220,
+        "counts": {
+          "combinations": 16,
+          "prefix_validations": 1,
+          "route_expansions": 684,
+          "route_searches": 40,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.050559614000121655,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.009927415999982259,
+          "context": 0.010487228999863873
+        }
+      },
+      "catalog_build_checks": 3354,
+      "catalog_id": "765eb3d769e652224e41c2efaa32b4efca6bd52800ef74a2ebcb09b8ba5228cc",
+      "diagnostics": {
+        "active_missions": 4,
+        "alternatives_max": 5,
+        "alternatives_median": 4.0,
+        "alternatives_min": 3,
+        "contention_target": "high",
+        "critical_zones": 4,
+        "edges": 46,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 26,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 32,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0
+        }
+      },
+      "elapsed_seconds": 0.0823923369998738,
+      "issues": [],
+      "peak_rss_kib": 16128,
+      "snapshot_fingerprint": "1a449ebd882a5f7d2e4ceb411021cee38ec538580cce086ee27a5b96f31f58b5",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 2866,
+      "timings": {
+        "catalog_build_seconds": 0.009941887999957544,
+        "generation_seconds": 0.031032745999937106,
+        "structural_validation_seconds": 0.037027496000064275
+      }
+    },
+    "robot_count": 4,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.3688462679999702,
+    "family": "grid",
+    "report": {
+      "budget": {
+        "checks": 20259,
+        "counts": {
+          "combinations": 29,
+          "prefix_validations": 1,
+          "route_expansions": 2014,
+          "route_searches": 76,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.1642302570000993,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.024644704000138518,
+          "context": 0.03661263499998313
+        }
+      },
+      "catalog_build_checks": 11797,
+      "catalog_id": "50a75303254a83db6f0403acf7c35052dcee8a6d8c330e63b4ad342807872409",
+      "diagnostics": {
+        "active_missions": 8,
+        "alternatives_max": 6,
+        "alternatives_median": 3.0,
+        "alternatives_min": 3,
+        "contention_target": "high",
+        "critical_zones": 4,
+        "edges": 98,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 46,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 64,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0
+        }
+      },
+      "elapsed_seconds": 0.26972993000003953,
+      "issues": [],
+      "peak_rss_kib": 16640,
+      "snapshot_fingerprint": "4915b8366c3b9eb8f2da77e1023a1b7a4dae02e7f0655b25a33eac6ba89428a7",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 8462,
+      "timings": {
+        "catalog_build_seconds": 0.02466146899996602,
+        "generation_seconds": 0.1047562400001425,
+        "structural_validation_seconds": 0.13456623100000797
+      }
+    },
+    "robot_count": 8,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.7690439840000636,
+    "family": "grid",
+    "report": {
+      "budget": {
+        "checks": 54896,
+        "counts": {
+          "combinations": 81,
+          "prefix_validations": 1,
+          "route_expansions": 7527,
+          "route_searches": 152,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.4244195539999964,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.09691019699994285,
+          "context": 0.10666272499997831
+        }
+      },
+      "catalog_build_checks": 38118,
+      "catalog_id": "c098130e777b279837cb9585736b95c3da827ed5933d9af9029c77c9f379a49a",
+      "diagnostics": {
+        "active_missions": 12,
+        "alternatives_max": 8,
+        "alternatives_median": 7.5,
+        "alternatives_min": 3,
+        "contention_target": "high",
+        "critical_zones": 4,
+        "edges": 150,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 66,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 96,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0
+        }
+      },
+      "elapsed_seconds": 0.6698224510000728,
+      "issues": [],
+      "peak_rss_kib": 18716,
+      "snapshot_fingerprint": "b4f61510344a9ac7a786cae63cce59f9e0ba2a3590a44b706b3f5bad5496f545",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 16778,
+      "timings": {
+        "catalog_build_seconds": 0.09693740799980333,
+        "generation_seconds": 0.24445291700021698,
+        "structural_validation_seconds": 0.30996066500006236
+      }
+    },
+    "robot_count": 12,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.13746781400004693,
+    "family": "bypass",
+    "report": {
+      "budget": {
+        "checks": 4238,
+        "counts": {
+          "combinations": 8,
+          "prefix_validations": 1,
+          "route_expansions": 319,
+          "route_searches": 40,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.032391654000093695,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.005943983999941338,
+          "context": 0.006199292000019341
+        }
+      },
+      "catalog_build_checks": 2109,
+      "catalog_id": "1f17b02dfd0267b2537062ae2b46634aabc735d53ee9606aea1f5878a9940b3e",
+      "diagnostics": {
+        "active_missions": 4,
+        "alternatives_max": 2,
+        "alternatives_median": 2.0,
+        "alternatives_min": 2,
+        "contention_target": "high",
+        "critical_zones": 1,
+        "edges": 36,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 22,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "medium",
+        "potential_peak": 2.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 30,
+        "zone_potential_peaks": {
+          "Z00": 2.0
+        }
+      },
+      "elapsed_seconds": 0.05406050999999934,
+      "issues": [],
+      "peak_rss_kib": 16000,
+      "snapshot_fingerprint": "de14885f6c79975f0a3529fdf59d1293a0b51783d87f993b4cdae00583f84364",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 2129,
+      "timings": {
+        "catalog_build_seconds": 0.0059562730000379815,
+        "generation_seconds": 0.020972291999896697,
+        "structural_validation_seconds": 0.024060166000026584
+      }
+    },
+    "robot_count": 4,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.2659910200000013,
+    "family": "bypass",
+    "report": {
+      "budget": {
+        "checks": 16502,
+        "counts": {
+          "combinations": 16,
+          "prefix_validations": 1,
+          "route_expansions": 1417,
+          "route_searches": 112,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.10375160800003869,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.019768796000107614,
+          "context": 0.020466982000016287
+        }
+      },
+      "catalog_build_checks": 11033,
+      "catalog_id": "86beafd557abef5fe8d5ce09e9d1ce3f0c08f073b548095c0a6db9326ade8763",
+      "diagnostics": {
+        "active_missions": 8,
+        "alternatives_max": 2,
+        "alternatives_median": 2.0,
+        "alternatives_min": 2,
+        "contention_target": "high",
+        "critical_zones": 1,
+        "edges": 72,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 42,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "medium",
+        "potential_peak": 2.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 58,
+        "zone_potential_peaks": {
+          "Z00": 2.0
+        }
+      },
+      "elapsed_seconds": 0.17306839000002583,
+      "issues": [],
+      "peak_rss_kib": 16512,
+      "snapshot_fingerprint": "ebf24f2e87cd53a27ac1a0769dde1bc32deb2ef54f4041f06329a9b3655de6ab",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 5469,
+      "timings": {
+        "catalog_build_seconds": 0.019783707999977196,
+        "generation_seconds": 0.06828346799989049,
+        "structural_validation_seconds": 0.07937982499993268
+      }
+    },
+    "robot_count": 8,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.47188611899991884,
+    "family": "bypass",
+    "report": {
+      "budget": {
+        "checks": 41196,
+        "counts": {
+          "combinations": 24,
+          "prefix_validations": 1,
+          "route_expansions": 3755,
+          "route_searches": 216,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.24496815299994523,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.0597990490000484,
+          "context": 0.04484710399992764
+        }
+      },
+      "catalog_build_checks": 31075,
+      "catalog_id": "666fe38d3f1fde52d7a5d515dfece2f1c392c959670481ecb100b393164004e5",
+      "diagnostics": {
+        "active_missions": 12,
+        "alternatives_max": 2,
+        "alternatives_median": 2.0,
+        "alternatives_min": 2,
+        "contention_target": "high",
+        "critical_zones": 1,
+        "edges": 108,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 62,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "medium",
+        "potential_peak": 2.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 86,
+        "zone_potential_peaks": {
+          "Z00": 2.0
+        }
+      },
+      "elapsed_seconds": 0.392844642,
+      "issues": [],
+      "peak_rss_kib": 17408,
+      "snapshot_fingerprint": "c78e71ee31f66a6573ce9ce0812d1e490f93e560f09ed63f3987dc292f4fcabd",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 10121,
+      "timings": {
+        "catalog_build_seconds": 0.05981515300004503,
+        "generation_seconds": 0.14680416900000637,
+        "structural_validation_seconds": 0.17787610699997458
+      }
+    },
+    "robot_count": 12,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.20903363000002173,
+    "family": "multi_zone",
+    "report": {
+      "budget": {
+        "checks": 8695,
+        "counts": {
+          "combinations": 20,
+          "prefix_validations": 1,
+          "route_expansions": 1076,
+          "route_searches": 44,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.06875947999992604,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.01442337100002078,
+          "context": 0.015186002000064036
+        }
+      },
+      "catalog_build_checks": 4994,
+      "catalog_id": "3a654af98a090637538015b01ef4fad57e00c330ed32d21a5590c4ebc328b345",
+      "diagnostics": {
+        "active_missions": 4,
+        "alternatives_max": 6,
+        "alternatives_median": 5.0,
+        "alternatives_min": 4,
+        "contention_target": "high",
+        "critical_zones": 6,
+        "edges": 56,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 28,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 36,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0,
+          "Z04": 1.0,
+          "Z05": 1.0
+        }
+      },
+      "elapsed_seconds": 0.1127121150000221,
+      "issues": [],
+      "peak_rss_kib": 16256,
+      "snapshot_fingerprint": "842c250fcbcf3f7cc66b502bffe9da2097279a66be1a0bf5ba74ea33b9148362",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 3701,
+      "timings": {
+        "catalog_build_seconds": 0.014438184000027832,
+        "generation_seconds": 0.04294753299996046,
+        "structural_validation_seconds": 0.04989578699996855
+      }
+    },
+    "robot_count": 4,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.46660836000000927,
+    "family": "multi_zone",
+    "report": {
+      "budget": {
+        "checks": 28781,
+        "counts": {
+          "combinations": 37,
+          "prefix_validations": 1,
+          "route_expansions": 3464,
+          "route_searches": 84,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.22224212600008286,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.032481957999834776,
+          "context": 0.049772034000170606
+        }
+      },
+      "catalog_build_checks": 17258,
+      "catalog_id": "f5531b7f7182e7ef6c0cf6b8447a9092ba58a3f37f67abfc6e4f86cfd1b83ccb",
+      "diagnostics": {
+        "active_missions": 8,
+        "alternatives_max": 7,
+        "alternatives_median": 4.0,
+        "alternatives_min": 4,
+        "contention_target": "high",
+        "critical_zones": 6,
+        "edges": 120,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 48,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 72,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0,
+          "Z04": 1.0,
+          "Z05": 1.0
+        }
+      },
+      "elapsed_seconds": 0.369763925000143,
+      "issues": [],
+      "peak_rss_kib": 17024,
+      "snapshot_fingerprint": "c11be7b8dc09c8674031a534edb80eb0c9ed7dbb6b6d642debfc8b847421f2dd",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 11523,
+      "timings": {
+        "catalog_build_seconds": 0.03249790099994243,
+        "generation_seconds": 0.1464284559999669,
+        "structural_validation_seconds": 0.1829697580001266
+      }
+    },
+    "robot_count": 8,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.9720304489999307,
+    "family": "multi_zone",
+    "report": {
+      "budget": {
+        "checks": 77630,
+        "counts": {
+          "combinations": 93,
+          "prefix_validations": 1,
+          "route_expansions": 12178,
+          "route_searches": 164,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.5741386099998635,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.11875427599989052,
+          "context": 0.11486130200000844
+        }
+      },
+      "catalog_build_checks": 54173,
+      "catalog_id": "69f9cb42aa422410eed9980f3ea8e4b4b2e2e990a60803b9532f1e1d300aa566",
+      "diagnostics": {
+        "active_missions": 12,
+        "alternatives_max": 8,
+        "alternatives_median": 8.0,
+        "alternatives_min": 4,
+        "contention_target": "high",
+        "critical_zones": 6,
+        "edges": 184,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 68,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 108,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0,
+          "Z04": 1.0,
+          "Z05": 1.0
+        }
+      },
+      "elapsed_seconds": 0.8755041449999226,
+      "issues": [],
+      "peak_rss_kib": 19120,
+      "snapshot_fingerprint": "cc09453bd8ffe78ee2c126b8ad159a1de6922a0735daf2de0535445c0b72d94a",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 23457,
+      "timings": {
+        "catalog_build_seconds": 0.11878940799988413,
+        "generation_seconds": 0.3003106300000127,
+        "structural_validation_seconds": 0.4402313479999975
+      }
+    },
+    "robot_count": 12,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 1.215781995000043,
+    "family": "grid",
+    "report": {
+      "budget": {
+        "checks": 108936,
+        "counts": {
+          "combinations": 143,
+          "prefix_validations": 1,
+          "route_expansions": 16480,
+          "route_searches": 238,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.7036988869999732,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.18459115599989673,
+          "context": 0.13751901599994198
+        }
+      },
+      "catalog_build_checks": 81122,
+      "catalog_id": "33089ca8dd114cc027a7b381320564a7e649c38c5d6cb1dc592410e81992038d",
+      "diagnostics": {
+        "active_missions": 16,
+        "alternatives_max": 8,
+        "alternatives_median": 8.0,
+        "alternatives_min": 3,
+        "contention_target": "high",
+        "critical_zones": 4,
+        "edges": 202,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 86,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 128,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0
+        }
+      },
+      "elapsed_seconds": 1.1309621749999224,
+      "issues": [],
+      "peak_rss_kib": 20408,
+      "snapshot_fingerprint": "3d102d3f16de3381909ca4c7d70d6c3958cdb4b99643df3ab3b7edd92676edc5",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 27814,
+      "timings": {
+        "catalog_build_seconds": 0.18480352200003836,
+        "generation_seconds": 0.42638072699992335,
+        "structural_validation_seconds": 0.4956251109999812
+      }
+    },
+    "robot_count": 16,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 0.6921639340000638,
+    "family": "bypass",
+    "report": {
+      "budget": {
+        "checks": 82593,
+        "counts": {
+          "combinations": 32,
+          "prefix_validations": 1,
+          "route_expansions": 7773,
+          "route_searches": 352,
+          "validations": 1
+        },
+        "elapsed_seconds": 0.38763859899995623,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.0779505269999845,
+          "context": 0.07652827599986267
+        }
+      },
+      "catalog_build_checks": 66508,
+      "catalog_id": "929e795d0b3b9b4116dd3ef3384926e016841a872f3574bfcc57fe467bd6f3c6",
+      "diagnostics": {
+        "active_missions": 16,
+        "alternatives_max": 2,
+        "alternatives_median": 2.0,
+        "alternatives_min": 2,
+        "contention_target": "high",
+        "critical_zones": 1,
+        "edges": 144,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 82,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "medium",
+        "potential_peak": 2.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 114,
+        "zone_potential_peaks": {
+          "Z00": 2.0
+        }
+      },
+      "elapsed_seconds": 0.6065355920000002,
+      "issues": [],
+      "peak_rss_kib": 18176,
+      "snapshot_fingerprint": "f9497a063b25d10445239638ec5bcade0debd9641db66ad5798410c79883e146",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 16085,
+      "timings": {
+        "catalog_build_seconds": 0.07796911500008719,
+        "generation_seconds": 0.21812875199998416,
+        "structural_validation_seconds": 0.29864095199991425
+      }
+    },
+    "robot_count": 16,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 1.647556578999911,
+    "family": "multi_zone",
+    "report": {
+      "budget": {
+        "checks": 153192,
+        "counts": {
+          "combinations": 159,
+          "prefix_validations": 1,
+          "route_expansions": 26205,
+          "route_searches": 254,
+          "validations": 1
+        },
+        "elapsed_seconds": 1.0246836240000903,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.20182777300010457,
+          "context": 0.23695411900007457
+        }
+      },
+      "catalog_build_checks": 113689,
+      "catalog_id": "97d41a4ccb64dd6c7cb51b49dea0950b3a312a3e90c570f46eb6ad96aaa7b7d8",
+      "diagnostics": {
+        "active_missions": 16,
+        "alternatives_max": 8,
+        "alternatives_median": 8.0,
+        "alternatives_min": 4,
+        "contention_target": "high",
+        "critical_zones": 6,
+        "edges": 248,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 88,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 144,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0,
+          "Z04": 1.0,
+          "Z05": 1.0
+        }
+      },
+      "elapsed_seconds": 1.5523064870001235,
+      "issues": [],
+      "peak_rss_kib": 21132,
+      "snapshot_fingerprint": "9c9c269ca55d90e3ec4f2d60be229b2aede30ce5b096998cf9f34f5202890cde",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 39503,
+      "timings": {
+        "catalog_build_seconds": 0.2018468320000011,
+        "generation_seconds": 0.5268755330000658,
+        "structural_validation_seconds": 0.7978425680000782
+      }
+    },
+    "robot_count": 16,
+    "status": "VALID"
+  },
+  {
+    "elapsed_seconds": 3.5867759069999465,
+    "family": "multi_zone",
+    "report": {
+      "budget": {
+        "checks": 315204,
+        "counts": {
+          "combinations": 234,
+          "prefix_validations": 1,
+          "route_expansions": 48051,
+          "route_searches": 376,
+          "validations": 1
+        },
+        "elapsed_seconds": 2.3516114990000005,
+        "interruptions": [],
+        "live_labels": 0,
+        "peak_live_labels": 0,
+        "reservations": 0,
+        "timings": {
+          "catalogs": 0.47864482899990435,
+          "context": 0.5724253060000137
+        }
+      },
+      "catalog_build_checks": 231273,
+      "catalog_id": "68217596d91ce803fdc0cbaf0503e7cc53ea9af0313d4a986b8ecb680fbaae2e",
+      "diagnostics": {
+        "active_missions": 24,
+        "alternatives_max": 8,
+        "alternatives_median": 8.0,
+        "alternatives_min": 4,
+        "contention_target": "high",
+        "critical_zones": 6,
+        "edges": 376,
+        "fraction_at_least_two": 1.0,
+        "holding_vertices": 128,
+        "nominal_route_rule": "catalog index 1; services/turns/moves at earliest free-flow times; union per robot and zone; half-open guards; no inter-robot reservations",
+        "observed_contention": "low",
+        "potential_peak": 1.0,
+        "shared_route_fraction": 1.0,
+        "target_mismatch": true,
+        "vertices": 216,
+        "zone_potential_peaks": {
+          "Z00": 1.0,
+          "Z01": 1.0,
+          "Z02": 1.0,
+          "Z03": 1.0,
+          "Z04": 1.0,
+          "Z05": 1.0
+        }
+      },
+      "elapsed_seconds": 3.4689869940000335,
+      "issues": [],
+      "peak_rss_kib": 23008,
+      "snapshot_fingerprint": "1978bc6f7f3f22ab2600bdf37305a79ded875084e2469faa825edee333ead6aa",
+      "stage": "complete",
+      "status": "VALID",
+      "structural_validation_checks": 83931,
+      "timings": {
+        "catalog_build_seconds": 0.47866906499984907,
+        "generation_seconds": 1.1165327740000066,
+        "structural_validation_seconds": 1.8414390770001319
+      }
+    },
+    "robot_count": 24,
+    "status": "VALID"
+  }
+]

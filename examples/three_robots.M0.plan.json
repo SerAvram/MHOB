@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "plan": {
+    "snapshot_id": "three-robots",
+    "context_version": 1,
+    "plan_id": "m0-e44b4d02ee4043f0912c2eca7345fdd8",
+    "robots": [
+      {
+        "robot_id": "1",
+        "operations": [
+          {
+            "id": "d0:0:pickup",
+            "kind": "pickup",
+            "start": 0,
+            "end": 10,
+            "vertex": "A1",
+            "edge_id": null,
+            "task_id": "q1",
+            "target_orientation": null
+          },
+          {
+            "id": "d0:0:move",
+            "kind": "move",
+            "start": 10,
+            "end": 60,
+            "vertex": null,
+            "edge_id": "A1B1",
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:1:delivery",
+            "kind": "delivery",
+            "start": 60,
+            "end": 70,
+            "vertex": "B1",
+            "edge_id": null,
+            "task_id": "q1",
+            "target_orientation": null
+          },
+          {
+            "id": "d0:1:move",
+            "kind": "move",
+            "start": 70,
+            "end": 100,
+            "vertex": null,
+            "edge_id": "B1P1",
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:2:park",
+            "kind": "park",
+            "start": 100,
+            "end": null,
+            "vertex": "P1",
+            "edge_id": null,
+            "task_id": null,
+            "target_orientation": null
+          }
+        ]
+      },
+      {
+        "robot_id": "2",
+        "operations": [
+          {
+            "id": "d0:0:pickup",
+            "kind": "pickup",
+            "start": 0,
+            "end": 10,
+            "vertex": "A2",
+            "edge_id": null,
+            "task_id": "q2",
+            "target_orientation": null
+          },
+          {
+            "id": "d0:0:wait",
+            "kind": "wait",
+            "start": 10,
+            "end": 64,
+            "vertex": "A2",
+            "edge_id": null,
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:0:move",
+            "kind": "move",
+            "start": 64,
+            "end": 114,
+            "vertex": null,
+            "edge_id": "A2B2",
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:1:delivery",
+            "kind": "delivery",
+            "start": 114,
+            "end": 124,
+            "vertex": "B2",
+            "edge_id": null,
+            "task_id": "q2",
+            "target_orientation": null
+          },
+          {
+            "id": "d0:1:move",
+            "kind": "move",
+            "start": 124,
+            "end": 154,
+            "vertex": null,
+            "edge_id": "B2P2",
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:2:park",
+            "kind": "park",
+            "start": 154,
+            "end": null,
+            "vertex": "P2",
+            "edge_id": null,
+            "task_id": null,
+            "target_orientation": null
+          }
+        ]
+      },
+      {
+        "robot_id": "3",
+        "operations": [
+          {
+            "id": "d0:0:pickup",
+            "kind": "pickup",
+            "start": 0,
+            "end": 10,
+            "vertex": "A3",
+            "edge_id": null,
+            "task_id": "q3",
+            "target_orientation": null
+          },
+          {
+            "id": "d0:0:wait",
+            "kind": "wait",
+            "start": 10,
+            "end": 118,
+            "vertex": "A3",
+            "edge_id": null,
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:0:move",
+            "kind": "move",
+            "start": 118,
+            "end": 168,
+            "vertex": null,
+            "edge_id": "A3B3",
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:1:delivery",
+            "kind": "delivery",
+            "start": 168,
+            "end": 178,
+            "vertex": "B3",
+            "edge_id": null,
+            "task_id": "q3",
+            "target_orientation": null
+          },
+          {
+            "id": "d0:1:move",
+            "kind": "move",
+            "start": 178,
+            "end": 208,
+            "vertex": null,
+            "edge_id": "B3P3",
+            "task_id": null,
+            "target_orientation": null
+          },
+          {
+            "id": "d0:2:park",
+            "kind": "park",
+            "start": 208,
+            "end": null,
+            "vertex": "P3",
+            "edge_id": null,
+            "task_id": null,
+            "target_orientation": null
+          }
+        ]
+      }
+    ],
+    "genotype": {
+      "robot_ids": [
+        "1",
+        "2",
+        "3"
+      ],
+      "kappa": [
+        1,
+        1,
+        1
+      ],
+      "pi": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  }
+}

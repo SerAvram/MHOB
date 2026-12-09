@@ -1,0 +1,284 @@
+{
+  "finished_runs": 9,
+  "incomplete": false,
+  "interpretation": "Descriptive fixed-snapshot replay only; no pooled absolute JT across fleet sizes; failures included; no superiority claims from smoke/pilot. Contention target and free-flow proxy are not measured rho.",
+  "manifest_id": "f43cac385751072a08216620c1443de2dd5cd9fa9d0cf3c81eb11283f451d01d",
+  "paired_comparisons": [
+    {
+      "a_wins": 0,
+      "b_wins": 1,
+      "comparison": "M0_vs_D-ABC",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.75,
+          0.75
+        ],
+        "mean": 0.75,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 0,
+      "topology": "bottleneck"
+    },
+    {
+      "a_wins": 0,
+      "b_wins": 0,
+      "comparison": "M0_vs_B",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 1,
+      "topology": "bottleneck"
+    },
+    {
+      "a_wins": 1,
+      "b_wins": 0,
+      "comparison": "D-ABC_vs_B",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          -0.75,
+          -0.75
+        ],
+        "mean": -0.75,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 0,
+      "topology": "bottleneck"
+    },
+    {
+      "a_wins": 0,
+      "b_wins": 0,
+      "comparison": "M0_vs_D-ABC",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 1,
+      "topology": "bypass"
+    },
+    {
+      "a_wins": 0,
+      "b_wins": 0,
+      "comparison": "M0_vs_B",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 1,
+      "topology": "bypass"
+    },
+    {
+      "a_wins": 0,
+      "b_wins": 0,
+      "comparison": "D-ABC_vs_B",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 1,
+      "topology": "bypass"
+    },
+    {
+      "a_wins": 0,
+      "b_wins": 0,
+      "comparison": "M0_vs_D-ABC",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 1,
+      "topology": "grid"
+    },
+    {
+      "a_wins": 0,
+      "b_wins": 0,
+      "comparison": "M0_vs_B",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 1,
+      "topology": "grid"
+    },
+    {
+      "a_wins": 0,
+      "b_wins": 0,
+      "comparison": "D-ABC_vs_B",
+      "contention_target": "high",
+      "exact_two_sided_sign_p": 1.0,
+      "paired_jt_difference_seconds_only_when_both_valid": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1
+      },
+      "pairs": 1,
+      "robot_count": 4,
+      "ties": 1,
+      "topology": "grid"
+    }
+  ],
+  "pending_runs": 0,
+  "phase": "smoke",
+  "preparation_failures": 0,
+  "stratified_statistics": [
+    {
+      "algorithm": "B",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 38.25,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "bottleneck",
+      "valid": 1
+    },
+    {
+      "algorithm": "M0",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 38.25,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "bottleneck",
+      "valid": 1
+    },
+    {
+      "algorithm": "D-ABC",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 37.5,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "bottleneck",
+      "valid": 1
+    },
+    {
+      "algorithm": "B",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 33.0,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "bypass",
+      "valid": 1
+    },
+    {
+      "algorithm": "M0",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 33.0,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "bypass",
+      "valid": 1
+    },
+    {
+      "algorithm": "D-ABC",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 33.0,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "bypass",
+      "valid": 1
+    },
+    {
+      "algorithm": "B",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 17.0,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "grid",
+      "valid": 1
+    },
+    {
+      "algorithm": "M0",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 17.0,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "grid",
+      "valid": 1
+    },
+    {
+      "algorithm": "D-ABC",
+      "contention_target": "high",
+      "finished": 1,
+      "jt_mean_success_only": 17.0,
+      "planned": 1,
+      "robot_count": 4,
+      "success_fraction": 1.0,
+      "topology": "grid",
+      "valid": 1
+    }
+  ],
+  "total_planned_runs": 9
+}

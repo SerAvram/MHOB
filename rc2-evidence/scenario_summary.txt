@@ -1,0 +1,6 @@
+snapshots=24; valid=24; mismatch=9
+family | snapshots | VALID | mismatch | observed(low/medium/high)
+bottleneck | 6 | 6 | 2 | 1/3/2
+bypass | 6 | 6 | 3 | 0/4/2
+grid | 6 | 6 | 2 | 1/3/2
+multi_zone | 6 | 6 | 2 | 1/4/1

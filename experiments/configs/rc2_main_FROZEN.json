@@ -1,0 +1,110 @@
+{
+  "abc_config": {
+    "boundary_test": false,
+    "e_init": 16,
+    "max_cycles": 3,
+    "n_onlookers": 4,
+    "n_sources": 4,
+    "r_max": 1,
+    "trial_limit": 2
+  },
+  "contention_targets": [
+    "medium",
+    "high"
+  ],
+  "deadline_seconds": 600,
+  "decoder_limits": {
+    "alternatives": 2000000,
+    "checks": 40000000,
+    "labels": 250000,
+    "timing_alternatives": 1000000,
+    "timing_labels": 140000,
+    "validator_checks": 3000000
+  },
+  "freeze": {
+    "decision_note": "RC2 pilot independently accepted: 24 snapshots, 72 independently validated paired results, complete initialization and operator coverage for all 48 metaheuristic runs. No scenarios excluded. Budgets and preregistered main design remain unchanged. No superiority claim is made from pilot.",
+    "pilot_completed": 72,
+    "pilot_manifest_id": "d6ed4949b4faa2d9567e318a5f674b37217a35c7ff7d2fc572c50a4e19010bf7",
+    "pilot_summary_digest": "167dba66c7e4f6115a92d036d31ebbf0169e7568f22999bf9359e94f4333799b"
+  },
+  "generators": [
+    {
+      "design": "controlled_v1",
+      "family": "bottleneck",
+      "robot_counts": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "design": "controlled_v1",
+      "family": "grid",
+      "robot_counts": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "design": "controlled_v1",
+      "family": "bypass",
+      "robot_counts": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "design": "controlled_v1",
+      "family": "multi_zone",
+      "robot_counts": [
+        4,
+        8,
+        12
+      ]
+    }
+  ],
+  "k_max": 8,
+  "max_alternatives": 10000000,
+  "max_checks": 300000000,
+  "max_evals": 36,
+  "max_labels": 500000,
+  "max_live_labels": 120000,
+  "max_reservations": 35000000,
+  "mhbo_config": {
+    "alpha_m": 0.9,
+    "boundary_test": false,
+    "e_fill": 2,
+    "e_init": 16,
+    "energy": 1.0,
+    "energy_step": 0.25,
+    "g_max": 3,
+    "g_stall": 2,
+    "mutation_probability": 0.3,
+    "p_max": 4,
+    "r_max": 1,
+    "s_hi": 1.0,
+    "s_lo": 0.5,
+    "s_max": 3,
+    "s_min": 0.01,
+    "worker_evals": 2
+  },
+  "optimizer_seed_base": 14002,
+  "phase": "main",
+  "preparation": {
+    "combinations": 10000,
+    "max_checks": 2000000,
+    "max_reservations": 200000,
+    "route_expansions": 100000,
+    "route_searches": 10000,
+    "timeout_seconds": 30
+  },
+  "r_max": 1,
+  "replicates": 10,
+  "scenario_seed_base": 14001,
+  "schema_version": 2,
+  "timeout_seconds": 635,
+  "validator_checks": 1000000,
+  "validator_reservations": 300000
+}

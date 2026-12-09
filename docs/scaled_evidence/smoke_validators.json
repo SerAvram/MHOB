@@ -1,0 +1,470 @@
+[
+  {
+    "job": "bottleneck-n4-high-r000--B",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 8909,
+      "reservation_count": 110,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 153,
+          "denominator": 4
+        },
+        "remaining_distance_m": "76",
+        "delivery_ticks": [
+          [
+            "T00",
+            20
+          ],
+          [
+            "T01",
+            40
+          ],
+          [
+            "T02",
+            47
+          ],
+          [
+            "T03",
+            46
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            23
+          ],
+          [
+            "R01",
+            43
+          ],
+          [
+            "R02",
+            50
+          ],
+          [
+            "R03",
+            49
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "bottleneck-n4-high-r000--DABC",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 9031,
+      "reservation_count": 111,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 75,
+          "denominator": 2
+        },
+        "remaining_distance_m": "76",
+        "delivery_ticks": [
+          [
+            "T00",
+            20
+          ],
+          [
+            "T01",
+            50
+          ],
+          [
+            "T02",
+            35
+          ],
+          [
+            "T03",
+            45
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            23
+          ],
+          [
+            "R01",
+            53
+          ],
+          [
+            "R02",
+            38
+          ],
+          [
+            "R03",
+            48
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "bottleneck-n4-high-r000--M0",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 8909,
+      "reservation_count": 110,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 153,
+          "denominator": 4
+        },
+        "remaining_distance_m": "76",
+        "delivery_ticks": [
+          [
+            "T00",
+            20
+          ],
+          [
+            "T01",
+            40
+          ],
+          [
+            "T02",
+            47
+          ],
+          [
+            "T03",
+            46
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            23
+          ],
+          [
+            "R01",
+            43
+          ],
+          [
+            "R02",
+            50
+          ],
+          [
+            "R03",
+            49
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "bypass-n4-high-r000--B",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 7756,
+      "reservation_count": 98,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 33,
+          "denominator": 1
+        },
+        "remaining_distance_m": "56",
+        "delivery_ticks": [
+          [
+            "T00",
+            12
+          ],
+          [
+            "T01",
+            29
+          ],
+          [
+            "T02",
+            42
+          ],
+          [
+            "T03",
+            49
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            15
+          ],
+          [
+            "R01",
+            32
+          ],
+          [
+            "R02",
+            45
+          ],
+          [
+            "R03",
+            52
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "bypass-n4-high-r000--DABC",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 7756,
+      "reservation_count": 98,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 33,
+          "denominator": 1
+        },
+        "remaining_distance_m": "56",
+        "delivery_ticks": [
+          [
+            "T00",
+            12
+          ],
+          [
+            "T01",
+            29
+          ],
+          [
+            "T02",
+            42
+          ],
+          [
+            "T03",
+            49
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            15
+          ],
+          [
+            "R01",
+            32
+          ],
+          [
+            "R02",
+            45
+          ],
+          [
+            "R03",
+            52
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "bypass-n4-high-r000--M0",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 7756,
+      "reservation_count": 98,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 33,
+          "denominator": 1
+        },
+        "remaining_distance_m": "56",
+        "delivery_ticks": [
+          [
+            "T00",
+            12
+          ],
+          [
+            "T01",
+            29
+          ],
+          [
+            "T02",
+            42
+          ],
+          [
+            "T03",
+            49
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            15
+          ],
+          [
+            "R01",
+            32
+          ],
+          [
+            "R02",
+            45
+          ],
+          [
+            "R03",
+            52
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "grid-n4-high-r000--B",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 5975,
+      "reservation_count": 72,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 17,
+          "denominator": 1
+        },
+        "remaining_distance_m": "56",
+        "delivery_ticks": [
+          [
+            "T00",
+            17
+          ],
+          [
+            "T01",
+            17
+          ],
+          [
+            "T02",
+            17
+          ],
+          [
+            "T03",
+            17
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            20
+          ],
+          [
+            "R01",
+            20
+          ],
+          [
+            "R02",
+            20
+          ],
+          [
+            "R03",
+            20
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "grid-n4-high-r000--DABC",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 5975,
+      "reservation_count": 72,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 17,
+          "denominator": 1
+        },
+        "remaining_distance_m": "56",
+        "delivery_ticks": [
+          [
+            "T00",
+            17
+          ],
+          [
+            "T01",
+            17
+          ],
+          [
+            "T02",
+            17
+          ],
+          [
+            "T03",
+            17
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            20
+          ],
+          [
+            "R01",
+            20
+          ],
+          [
+            "R02",
+            20
+          ],
+          [
+            "R03",
+            20
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "job": "grid-n4-high-r000--M0",
+    "result": {
+      "status": "VALID",
+      "issues": [],
+      "checks": 5975,
+      "reservation_count": 72,
+      "metrics": {
+        "mean_flow_seconds": {
+          "numerator": 17,
+          "denominator": 1
+        },
+        "remaining_distance_m": "56",
+        "delivery_ticks": [
+          [
+            "T00",
+            17
+          ],
+          [
+            "T01",
+            17
+          ],
+          [
+            "T02",
+            17
+          ],
+          [
+            "T03",
+            17
+          ]
+        ],
+        "parking_ticks": [
+          [
+            "R00",
+            20
+          ],
+          [
+            "R01",
+            20
+          ],
+          [
+            "R02",
+            20
+          ],
+          [
+            "R03",
+            20
+          ]
+        ]
+      }
+    }
+  }
+]

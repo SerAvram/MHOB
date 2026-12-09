@@ -1,0 +1,120 @@
+{
+  "status": "VALID",
+  "genotype": {
+    "robot_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "kappa": [
+      1,
+      1,
+      1
+    ],
+    "pi": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "metrics": {
+    "mean_flow_seconds": {
+      "numerator": 62,
+      "denominator": 5
+    },
+    "remaining_distance_m": "18",
+    "delivery_ticks": [
+      [
+        "q1",
+        70
+      ],
+      [
+        "q2",
+        124
+      ],
+      [
+        "q3",
+        178
+      ]
+    ],
+    "parking_ticks": [
+      [
+        "1",
+        100
+      ],
+      [
+        "2",
+        154
+      ],
+      [
+        "3",
+        208
+      ]
+    ]
+  },
+  "issues": [],
+  "failed_robot": null,
+  "blocker": null,
+  "feasibility_only": false,
+  "counters": {
+    "counts": {
+      "alternatives": 9927,
+      "combinations": 4,
+      "decodes": 1,
+      "evals": 1,
+      "full_validations": 1,
+      "labels": 129,
+      "misses": 1,
+      "prefix_validations": 2,
+      "route_expansions": 24,
+      "route_searches": 15,
+      "timing_calls": 3,
+      "valid": 1,
+      "validations": 3
+    },
+    "checks": 194497,
+    "reservations": 50017,
+    "live_labels": 0,
+    "peak_live_labels": 5482,
+    "interruptions": [],
+    "elapsed_seconds": 0.4793063479999091,
+    "timings": {
+      "context": 0.004558230999919033,
+      "catalogs": 0.004180572999985088,
+      "timing": 0.4600229220000074,
+      "validate": 0.003481019999981072,
+      "d0": 0.4720145109999976
+    }
+  },
+  "limits": {
+    "evals": 100,
+    "decodes": 100,
+    "timing_calls": 1000,
+    "labels": 100000,
+    "live_labels": 100000,
+    "alternatives": 1000000,
+    "route_searches": 10000,
+    "route_expansions": 100000,
+    "combinations": 100000,
+    "repairs": 100,
+    "validations": 1000
+  },
+  "decoder_limits": {
+    "labels": 50000,
+    "checks": 5000000,
+    "alternatives": 500000,
+    "timing_labels": 20000,
+    "timing_alternatives": 200000,
+    "validator_checks": 1000000
+  },
+  "algorithm": "B",
+  "output_written": true,
+  "catalog_id": "902c01b797fbdc2df0d3eab5cc9e5cfeeb38f00d1094fd4aef910f37cd627d58",
+  "configuration": {
+    "k_max": 8,
+    "r_max": 8,
+    "max_checks": 5000000,
+    "max_reservations": 1000000,
+    "deadline_seconds": null
+  }
+}

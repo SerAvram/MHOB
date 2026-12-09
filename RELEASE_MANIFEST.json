@@ -1,0 +1,24 @@
+{
+  "name": "MHBO RC2 source, completed pilot/main evidence and offline defense viewer",
+  "project_version": "0.6.2",
+  "source_digest_expected": "4f70bb2481c9adc40a2e93ba0b59b3c68e1724c0845d2ae4f123a5b973920a17",
+  "frozen_config_sha256": "62e38aa8cd8a96d6f197d2be7ab84debe0852372f589c44df09f908392a3eda8",
+  "pilot_manifest_id": "d6ed4949b4faa2d9567e318a5f674b37217a35c7ff7d2fc572c50a4e19010bf7",
+  "main_manifest_id": "9c9fd2e853e451efb26f70c1e283aeb0a3a69b0e8e5343ac45fd32855c5075f8",
+  "included": {
+    "pilot_complete_records": 72,
+    "main_complete_records": 720,
+    "viewer_scenarios": 240,
+    "viewer_algorithm_plans": 720
+  },
+  "excluded": "Old transferred .venv, Python caches, outdated 0.6.0 wheel, partial/in-progress ablation outputs; the historical source remains unchanged",
+  "limitations": "Pilot/main are existing accepted evidence, not a new experiment; no licensing terms inferred; screenshot browser rendering not independently confirmed in current container",
+  "files_for_verification": [
+    "src/mhbo_warehouse/experiments/core.py",
+    "RC2_MAIN_EVIDENCE.zip",
+    "defense-ui/data.js",
+    "experiments/configs/rc2_main_FROZEN.json",
+    "ІНСТРУКЦІЯ_UBUNTU_TMUX_ЗАХИСТ_UA.md",
+    "АУДИТ_КОДУ_UA.md"
+  ]
+}

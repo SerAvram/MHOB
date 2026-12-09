@@ -1,0 +1,12 @@
+{
+  "checks": "preregistration structure, paired budget, scenario matrix, disjoint seeds",
+  "main_runs": 720,
+  "main_snapshots": 240,
+  "main_template_digest": "61b41437e115f9a75f5adcbaa99c10b39f87cb330a79ea21b1f63a4bfdb09d1a",
+  "pilot_config_digest": "7cc694908378c1f53ae33f75a22bbe6f8357dea679c905c8146dd48a4e46e331",
+  "pilot_runs": 72,
+  "pilot_snapshots": 24,
+  "problems": [],
+  "source_digest": "4f70bb2481c9adc40a2e93ba0b59b3c68e1724c0845d2ae4f123a5b973920a17",
+  "status": "PASS"
+}

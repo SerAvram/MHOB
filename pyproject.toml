@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mhbo-warehouse"
+version = "0.6.2"
+description = "Discrete warehouse planning with model-validated MHBO-W and D-ABC"
+requires-python = ">=3.12"
+dependencies = []
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+mhbo-warehouse = "mhbo_warehouse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+
+[tool.setuptools.package-data]
+mhbo_warehouse = ["py.typed"]

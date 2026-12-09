@@ -1,0 +1,86 @@
+{
+  "case": "lanes-1",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "python": "3.12.14",
+  "robots": 1,
+  "vertices": 3,
+  "edges": 2,
+  "horizon_ticks": 120,
+  "status": "VALID",
+  "metrics": {
+    "mean_flow_seconds": null,
+    "remaining_distance_m": "6",
+    "delivery_ticks": [],
+    "parking_ticks": [
+      [
+        "00",
+        80
+      ]
+    ]
+  },
+  "catalog_id": "0f8ed9ffe4a7d9604fbde22ee0be3be76de7bc08632b08f61aad307b64c46c4f",
+  "uninstrumented": {
+    "counts": {
+      "alternatives": 837,
+      "combinations": 1,
+      "decodes": 1,
+      "evals": 1,
+      "full_validations": 1,
+      "labels": 33,
+      "misses": 1,
+      "prefix_validations": 2,
+      "route_expansions": 6,
+      "route_searches": 3,
+      "timing_calls": 1,
+      "valid": 1,
+      "validations": 3
+    },
+    "checks": 12223,
+    "reservations": 3329,
+    "live_labels": 0,
+    "peak_live_labels": 807,
+    "interruptions": [],
+    "elapsed_seconds": 0.033371000999977696,
+    "timings": {
+      "context": 0.0013364330000058544,
+      "catalogs": 0.0010903300000109084,
+      "timing": 0.0297654059999104,
+      "validate": 0.0010551080000595903,
+      "d0": 0.03223221900009321
+    }
+  },
+  "instrumented": {
+    "counts": {
+      "alternatives": 837,
+      "combinations": 1,
+      "decodes": 1,
+      "evals": 1,
+      "full_validations": 1,
+      "labels": 33,
+      "misses": 1,
+      "prefix_validations": 2,
+      "route_expansions": 6,
+      "route_searches": 3,
+      "timing_calls": 1,
+      "valid": 1,
+      "validations": 3
+    },
+    "checks": 12223,
+    "reservations": 3329,
+    "live_labels": 0,
+    "peak_live_labels": 807,
+    "interruptions": [],
+    "elapsed_seconds": 0.41746492699996907,
+    "timings": {
+      "context": 0.0198807179999676,
+      "catalogs": 0.01277771999991728,
+      "timing": 0.37257999199994174,
+      "validate": 0.014000105000036456,
+      "d0": 0.4044766660000505
+    }
+  },
+  "tracemalloc_peak_bytes": 676598,
+  "process_ru_maxrss_kib": 17536,
+  "same_plan_and_counters": true,
+  "profile": "         346623 function calls (344930 primitive calls) in 0.394 seconds\n\n   Ordered by: cumulative time\n   List reduced from 206 to 12 due to restriction <12>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.418    0.418 profile_small.py:81(execute)\n        1    0.000    0.000    0.417    0.417 baseline.py:32(plan_baseline)\n        1    0.000    0.000    0.405    0.405 evaluation.py:9(evaluate)\n        1    0.002    0.002    0.404    0.404 decoder_d0.py:21(decode_d0)\n        1    0.083    0.083    0.373    0.373 timing.py:27(timing)\n      839    0.059    0.000    0.184    0.000 context.py:46(claims)\n     5006    0.014    0.000    0.063    0.000 immutable.py:10(__post_init__)\n    17276    0.054    0.000    0.060    0.000 budgets.py:55(_check)\n    13061    0.010    0.000    0.056    0.000 budgets.py:64(consume)\n     1642    0.006    0.000    0.040    0.000 timing.py:57(op)\n      837    0.004    0.000    0.035    0.000 safe_intervals.py:89(check)\n        3    0.002    0.001    0.031    0.010 validator.py:36(_validate)\n\n\n"
+}
